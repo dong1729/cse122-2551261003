@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fff;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 28px 24px;
+}
+
+h1 {
+  color: #c2185b;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+/* Chia trang thanh hai cot: anh va noi dung. */
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-anh img {
+  display: block;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+  margin: 12px auto 0;
+}
+
+.nhan-muc {
+  display: inline-block;
+  background-color: #ffc0cb;
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 4px 10px;
+  margin: 0;
+}
+
+ul {
+  margin: 10px 0 20px;
+  padding-left: 22px;
+  line-height: 1.9;
+}
+
+.ds-vuong {
+  list-style-type: square;
+}
+
+.ds-tron {
+  list-style-type: circle;
+}
+
+.ban-quyen {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.ban-quyen a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+/* Tren man hinh nho, chuyen thanh mot cot de de doc. */
+@media (max-width: 600px) {
+  .bo-cuc-2-cot {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-anh img {
+    margin: 0 auto;
+  }
+}
