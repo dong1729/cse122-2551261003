@@ -1,3 +1,8 @@
+:root {
+  --banner-start: #c9a227;
+  --banner-end: #a8861b;
+}
+
 body {
   margin: 0;
   padding: 20px;
@@ -11,7 +16,7 @@ body {
   margin: 20px auto;
   padding: 28px 36px;
   box-sizing: border-box;
-  background: linear-gradient(160deg, #c9a227, #a8861b);
+  background: linear-gradient(160deg, var(--banner-start), var(--banner-end));
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
   overflow: hidden;
