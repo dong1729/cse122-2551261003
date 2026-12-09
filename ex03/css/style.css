@@ -1,3 +1,7 @@
+:root {
+  --ha-long-blue: #0b3d5c;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -22,7 +26,7 @@ body {
 }
 
 h1 {
-  color: #0b3d5c;
+  color: var(--ha-long-blue);
   text-align: center;
   font-size: 28px;
   line-height: 1.3;
@@ -30,7 +34,7 @@ h1 {
 }
 
 .sapo {
-  background-color: #0b3d5c;
+  background-color: var(--ha-long-blue);
   color: white;
   font-style: italic;
   padding: 14px 18px;
@@ -53,7 +57,7 @@ h1 {
 
 .than-bai::first-letter {
   float: left;
-  color: #0b3d5c;
+  color: var(--ha-long-blue);
   font-size: 3rem;
   font-weight: bold;
   line-height: 0.85;
