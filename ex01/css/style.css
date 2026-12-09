@@ -1,3 +1,8 @@
+:root {
+  --poem-red: #d40000;
+  --poem-blue: #0033cc;
+}
+
 body {
   margin: 0;
   padding: 24px;
@@ -25,26 +30,26 @@ h1 {
   margin: 0 0 20px;
   padding: 6px 0;
   font-size: 26px;
-  color: #d40000;
+  color: var(--poem-red);
   background-color: #ffd9e6;
 }
 
 /* Dinh dang chung cho ba kho tho */
 p {
   margin: 16px 0;
-  color: #0033cc;
+  color: var(--poem-blue);
   font-style: italic;
   line-height: 1.7;
 }
 
 /* Kho tho thu hai co mau do */
 .do {
-  color: #d40000;
+  color: var(--poem-red);
 }
 
 hr {
   width: 55%;
   margin: 18px auto;
   border: 0;
-  border-top: 1px solid #0033cc;
+  border-top: 1px solid var(--poem-blue);
 }
