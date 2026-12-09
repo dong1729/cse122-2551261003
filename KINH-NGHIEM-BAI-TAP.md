@@ -32,3 +32,9 @@ Nhận xét AI cho rằng các bài 01–04 thiếu thư mục và kho chỉ có
 - Đề bài 04 yêu cầu `text-transform: uppercase`, không yêu cầu thêm hiệu ứng `transform` độc lập. Tránh thêm hiệu ứng chỉ để chiều theo gợi ý AI khi đề không yêu cầu.
 - Xem thực tế: ảnh bài 03 hiện là bãi biển có hàng dừa, không đủ căn cứ xác nhận là Vịnh Hạ Long; ảnh bài 04 là thành phố về đêm nhưng không thấy rõ Cầu Rồng. Cần thay bằng ảnh đúng địa danh có nguồn phù hợp khi có tư liệu xác thực.
 - Kiểm tra ảnh và tên tệp thực tế, không chỉ đọc tên tệp; dùng tên chữ thường theo quy chuẩn nộp bài.
+
+## Kiểm tra điện thoại và ảnh
+
+- Sáu trang được xem trên trình duyệt ở khung nhìn khoảng 388 × 840 CSS pixel; ảnh và bố cục hiển thị. Bài 02, 03, 05 và 06 chuyển về một cột ở màn hình nhỏ.
+- Ảnh bài 02 trước đây có tuyết, khác ảnh mẫu tông vàng trong đề; ảnh hiện tại là ảnh Vạn Lý Trường Thành thay thế, không xác nhận là bản gốc của đề. Ảnh bài 03 và 04 được thay bằng ảnh có nguồn xác định về Vịnh Hạ Long và Cầu Rồng. Nguồn và giấy phép ghi trong README.
+- Đối chiếu hình ảnh với ảnh mẫu và nội dung, không chỉ dựa vào tên tệp hoặc đường dẫn. Kiểm tra hiển thị trên cả màn hình rộng và hẹp.
