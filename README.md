@@ -1,7 +1,7 @@
 # Bài tập Phát triển ứng dụng Web cơ bản
 
-Tác giả: Nguyễn Hoà Đông  
-Mã sinh viên: 2551261003  
+Tác giả: Nguyễn Hoà Đông
+Mã sinh viên: 2551261003
 Môn học: CSE122
 
 ## Giới thiệu
