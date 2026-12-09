@@ -26,6 +26,12 @@ h1 {
 
 img {
   width: 100%;
+  height: auto;
+}
+
+.bang-cuon {
+  min-width: 0;
+  overflow-x: auto;
 }
 
 table {
@@ -60,4 +66,10 @@ td:last-child {
 
 tbody tr:nth-child(even) {
   background-color: #fdf8ef;
+}
+
+@media (max-width: 700px) {
+  body { padding: 16px; }
+  .layout { grid-template-columns: 1fr; }
+  .layout img { max-width: 220px; margin: auto; }
 }
