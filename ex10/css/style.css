@@ -43,3 +43,43 @@ form {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
+
+label { display: block; font-weight: 600; }
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 9px 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  color: inherit;
+  background: #fff;
+  font: inherit;
+}
+
+textarea { resize: vertical; }
+.dong-dong-y, .dong-nut { display: flex; align-items: center; gap: 10px; }
+.dong-nut { flex-wrap: wrap; }
+
+button {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 6px;
+  color: inherit;
+  background: var(--gray);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[type="submit"] { background: var(--teal); color: #fff; }
+:focus-visible { outline: 2px solid #0d9488; outline-offset: 2px; }
+form output:empty { display: none; }
+
+@media (max-width: 520px) {
+  body { padding: 12px; }
+  header, form { padding: 16px; }
+  .dong-2-cot { grid-template-columns: minmax(0, 1fr); }
+}
