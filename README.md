@@ -1,43 +1,31 @@
-# Bài tập Phát triển ứng dụng Web cơ bản
+# CSE122 · Phát triển ứng dụng Web cơ bản
 
-Tác giả: Nguyễn Hoà Đông
-Mã sinh viên: 2551261003
-Môn học: CSE122
+**Nguyễn Hoà Đông · 2551261003**
 
-## Giới thiệu
+![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
+![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-7%2F30-16855B)
 
-Kho lưu các bài thực hành HTML và CSS.
-Mỗi bài có một thư mục riêng để dễ kiểm tra và chạy độc lập.
+## 📚 Mở bài thực hành
 
-## Các bài đã thực hiện
+| Bài | Chủ đề | Kỹ thuật chính |
+| --- | --- | --- |
+| [01](ex01/) | Bốn mùa | Văn bản, khung thơ |
+| [02](ex02/) | Hành trình Trung Hoa | Ảnh nổi, nền chuyển sắc |
+| [03](ex03/) | Vịnh Hạ Long | Bố cục bài viết, chữ cái đầu đoạn |
+| [04](ex04/) | Thành phố Đà Nẵng | Banner ảnh, nhấn mạnh văn bản |
+| [05](ex05/) | Hoa tươi Nhân Ái | Grid, danh sách |
+| [06](ex06/) | Các món ngon Hà Nội | Bảng dữ liệu, tiêu đề cột |
+| [07](ex07/) | Khuyến mãi Double Rich | Grid hai cột, ảnh nổi, responsive |
 
-- `ex01/`: Trang thơ Bốn mùa.
-- `ex02/`: Quảng cáo tour Hành trình Trung Hoa.
-- `ex03/`: Giới thiệu Vịnh Hạ Long.
-- `ex04/`: Giới thiệu thành phố Đà Nẵng.
-- `ex05/`: Công ty Hoa tươi Nhân Ái.
-- `ex06/`: Bảng các món ngon Hà Nội.
+## ▶️ Chạy trên máy
 
-## Cấu trúc
+1. Tải hoặc clone kho mã.
+2. Mở thư mục bài, chẳng hạn `ex07/`.
+3. Mở `index.html` bằng Cốc Cốc hoặc chạy qua Live Server trong VS Code.
 
-Mỗi thư mục bài chứa `index.html` và `css/style.css`.
-Những bài có ảnh lưu ảnh trong thư mục `images/` của bài.
+Giữ nguyên các thư mục `css/` và `images/` để trình duyệt tải đúng tệp. Bảng trên theo dõi mã nguồn trong kho. Xem điểm và trạng thái nộp trên [KTZSmartLMS](https://vietcodedi.id.vn/student/assignments).
 
-## Cách chạy
+## 🧪 Nhật ký thực hành
 
-1. Tải hoặc sao chép kho mã về máy.
-2. Mở thư mục bài muốn xem, ví dụ `ex02/`.
-3. Mở `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
-4. Giữ nguyên cấu trúc thư mục để CSS và ảnh tải đúng.
-
-## Công nghệ
-
-Các bài sử dụng HTML5 và CSS3; không cần cài đặt thư viện.
-Một số bài có điều chỉnh bố cục cho màn hình nhỏ.
-
-## Nguồn ảnh được thay thế
-
-- Bài 02: [Vạn Lý Trường Thành — SylviaWetzel](https://commons.wikimedia.org/wiki/File:Great-wall-of-china-804886_960_720.jpg), CC0 1.0. Ảnh thay thế, không xác nhận là ảnh gốc trong mẫu đề.
-- Bài 03: [Vịnh Hạ Long — Mustang Joe](https://commons.wikimedia.org/wiki/File:H%E1%BA%A1_Long_Bay_Panorama,_Vietnam.jpg), CC0 1.0; dùng bản thu nhỏ 1280 px.
-- Bài 04: [Cầu Rồng — Thangphan](https://commons.wikimedia.org/wiki/File:Da_nang_dragon_bridge.jpg), CC0 1.0.
-- Chi tiết giấy phép: https://creativecommons.org/publicdomain/zero/1.0/
+Mỗi bài có các commit theo giai đoạn. Xem [kinh nghiệm từ các lần chấm trước](KINH-NGHIEM-BAI-TAP.md) để đối chiếu cấu trúc, đường dẫn và cách kiểm tra giao diện.
