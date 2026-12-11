@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-11%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-12%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -21,6 +21,7 @@
 | [09](ex09/) | Hồ sơ cá nhân trực tuyến | Grid, avatar CSS, thẻ kỹ năng |
 | [10](ex10/) | Biểu mẫu liên hệ khách hàng | HTML5 Form, Grid, kiểm tra dữ liệu |
 | [11](ex11/) | Thư viện ảnh danh thắng Việt Nam | Figure, figcaption, lưới ảnh |
+| [12](ex12/) | In lịch tờ | JavaScript Date, Intl, kiểm tra ngày |
 
 ## ▶️ Chạy trên máy
 
