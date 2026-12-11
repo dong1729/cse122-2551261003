@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>In lịch tờ</title>
+  </head>
+  <body>
+    <main class="khung-bai">
+      <h1>In lịch tờ</h1>
+      <div class="to-lich" id="ket-qua" aria-live="polite">
+        <div class="nam"></div>
+        <div class="thang"></div>
+        <div class="ngay"></div>
+        <div class="thu"></div>
+      </div>
+      <p class="chao" id="loi-chao"></p>
+      <form id="form-lich">
+        <label>Ngày
+          <input id="day" name="day" type="number" min="1" max="31" step="1" required />
+        </label>
+        <label>Tháng
+          <input id="month" name="month" type="number" min="1" max="12" step="1" required />
+        </label>
+        <label>Năm
+          <input id="year" name="year" type="number" min="1" max="9999" step="1" required />
+        </label>
+        <button type="submit">In lịch</button>
+      </form>
+      <p id="date-error" role="alert"></p>
+    </main>
+  </body>
+</html>
