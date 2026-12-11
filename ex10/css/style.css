@@ -1,0 +1,45 @@
+:root {
+  --teal: #0f766e;
+  --gray: #e2e8f0;
+  --ink: #1e293b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f1f5f9;
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.the-form {
+  max-width: 660px;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(30 41 59 / 13%);
+}
+
+header {
+  padding: 20px 26px;
+  background: var(--teal);
+  color: #fff;
+}
+
+header h1 { margin: 0 0 4px; }
+header p { margin: 0; }
+
+form {
+  display: grid;
+  gap: 16px;
+  padding: 24px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
