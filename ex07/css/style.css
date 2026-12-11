@@ -54,3 +54,70 @@ h1 {
 .vach-ngan {
   background: var(--divider);
 }
+
+.cot-trai {
+  display: flow-root;
+}
+
+.cot-trai img {
+  float: right;
+  width: 34%;
+  max-width: 132px;
+  height: auto;
+  margin: 0 0 10px 12px;
+}
+
+h2 {
+  margin-block: 0 6px;
+  color: var(--red);
+  font-size: 1.0625rem;
+}
+
+h2::before {
+  content: "□" / "";
+  margin-inline-end: 6px;
+}
+
+p,
+ul,
+ol {
+  margin-block: 0 14px;
+}
+
+ul,
+ol {
+  padding-inline-start: 22px;
+}
+
+li + li {
+  margin-block-start: 6px;
+}
+
+@media (max-width: 620px) {
+  body {
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+
+  .than {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .vach-ngan {
+    min-height: 1px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cot-trai img {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 0 auto 12px;
+  }
+}
