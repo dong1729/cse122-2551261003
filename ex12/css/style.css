@@ -1,0 +1,53 @@
+:root { --red: #c62828; --blue: #1565c0; }
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px 12px;
+  color: #24364c;
+  background-color: #edf4fb;
+  background-image: repeating-linear-gradient(45deg, #dce8f4 0 1px, transparent 1px 12px);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.khung-bai {
+  width: min(100%, 420px);
+  margin-inline: auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgb(255 255 255 / 94%);
+  box-shadow: 0 8px 24px rgb(30 55 85 / 16%);
+  text-align: center;
+}
+
+h1 { margin: 0 0 12px; font-size: 1.4rem; }
+
+.to-lich {
+  padding: 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.nam { color: var(--red); font-size: 14px; }
+.thang, .thu { color: var(--blue); font-size: 18px; }
+.ngay { color: var(--red); font-size: 52px; font-weight: 700; }
+.chao { margin: 16px 0; color: var(--red); font-size: 17px; font-style: italic; }
+
+#form-lich {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+}
+
+#form-lich label { display: grid; gap: 3px; text-align: start; }
+input, button { font: inherit; padding: 4px 6px; }
+input { width: 58px; }
+#year { width: 75px; }
+button { background: var(--blue); color: #fff; border: 0; border-radius: 5px; cursor: pointer; }
+#date-error { margin: 8px 0 0; color: var(--red); }
+#date-error:empty { display: none; }
