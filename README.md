@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-8%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-9%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -18,6 +18,7 @@
 | [06](ex06/) | Các món ngon Hà Nội | Bảng dữ liệu, tiêu đề cột |
 | [07](ex07/) | Khuyến mãi Double Rich | Grid hai cột, ảnh nổi, responsive |
 | [08](ex08/) | Ai? Cái gì? Ở đâu? | Sidebar, liên kết neo, lưới bài viết |
+| [09](ex09/) | Hồ sơ cá nhân trực tuyến | Grid, avatar CSS, thẻ kỹ năng |
 
 ## ▶️ Chạy trên máy
 
