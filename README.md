@@ -26,7 +26,3 @@
 3. Mở `index.html` bằng Cốc Cốc hoặc chạy qua Live Server trong VS Code.
 
 Giữ nguyên các thư mục `css/` và `images/` để trình duyệt tải đúng tệp. Bảng trên theo dõi mã nguồn trong kho. Xem điểm và trạng thái nộp trên [KTZSmartLMS](https://vietcodedi.id.vn/student/assignments).
-
-## 🧪 Nhật ký thực hành
-
-Mỗi bài có các commit theo giai đoạn. Xem [kinh nghiệm từ các lần chấm trước](KINH-NGHIEM-BAI-TAP.md) để đối chiếu cấu trúc, đường dẫn và cách kiểm tra giao diện.
