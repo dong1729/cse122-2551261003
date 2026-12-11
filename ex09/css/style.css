@@ -40,3 +40,43 @@ body {
 }
 .cot-phai section { margin-bottom: 18px; }
 .cot-phai p { margin: 0; }
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  margin-inline: auto;
+  background: white;
+  border-radius: 50%;
+  color: var(--blue);
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.ky-nang,
+.lien-ket {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.ky-nang li {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--line);
+  color: var(--navy);
+}
+
+.lien-ket a { color: var(--blue); }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+@media (max-width: 640px) {
+  body { padding: 12px; }
+  .the-cv { grid-template-columns: minmax(0, 1fr); }
+  .cot-phai { padding: 20px; }
+}
