@@ -1,0 +1,56 @@
+:root {
+  --red: #c8102e;
+  --pink: #fbe3e8;
+  --white: #fff;
+  --divider: #ded5d8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #e9ebf0;
+  color: #252125;
+  font: 1rem/1.6 Arial, sans-serif;
+}
+
+.khung-km {
+  max-width: 860px;
+  margin-inline: auto;
+  background: var(--white);
+  box-shadow: 0 12px 30px rgb(0 0 0 / 15%);
+}
+
+.khung-km header {
+  padding: 14px;
+  background: var(--red);
+  color: var(--white);
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.625rem;
+}
+
+.dai-phu {
+  padding: 7px;
+  background: var(--pink);
+  color: var(--red);
+  font-weight: 700;
+  text-align: center;
+}
+
+.than {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+  gap: 20px;
+  padding: 24px;
+}
+
+.vach-ngan {
+  background: var(--divider);
+}
