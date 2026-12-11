@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-9%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-10%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -19,6 +19,7 @@
 | [07](ex07/) | Khuyến mãi Double Rich | Grid hai cột, ảnh nổi, responsive |
 | [08](ex08/) | Ai? Cái gì? Ở đâu? | Sidebar, liên kết neo, lưới bài viết |
 | [09](ex09/) | Hồ sơ cá nhân trực tuyến | Grid, avatar CSS, thẻ kỹ năng |
+| [10](ex10/) | Biểu mẫu liên hệ khách hàng | HTML5 Form, Grid, kiểm tra dữ liệu |
 
 ## ▶️ Chạy trên máy
 
