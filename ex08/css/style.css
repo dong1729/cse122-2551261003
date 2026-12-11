@@ -67,3 +67,57 @@ h3 {
   margin: 0 0 4px;
   color: #114c8d;
 }
+
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px;
+  gap: 14px;
+}
+
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+article p {
+  margin: 0;
+}
+
+.back-to-top {
+  display: inline-block;
+  margin: 8px 14px;
+}
+
+a:focus-visible {
+  outline: 2px solid #114c8d;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (max-width: 650px) {
+  .portal {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+  }
+
+  article {
+    grid-template-columns: minmax(0, 1fr) minmax(72px, 30%);
+  }
+}
+
+@media (max-width: 360px) {
+  article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  article img {
+    width: min(100%, 140px);
+  }
+}
