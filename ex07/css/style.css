@@ -47,22 +47,32 @@ h1 {
 .than {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
-  gap: 20px;
-  padding: 24px;
+  grid-template-areas:
+    ". divider products"
+    "prizes . .";
+  gap: 16px 20px;
+  padding: 22px 24px;
+  font-size: 0.875rem;
 }
 
 .vach-ngan {
+  grid-area: divider;
   background: var(--divider);
 }
 
 .cot-trai {
+  grid-area: products;
   display: flow-root;
+}
+
+.cot-phai {
+  grid-area: prizes;
 }
 
 .cot-trai img {
   float: right;
-  width: 34%;
-  max-width: 132px;
+  width: 47%;
+  max-width: 180px;
   height: auto;
   margin: 0 0 10px 12px;
 }
@@ -104,6 +114,7 @@ li + li {
 
   .than {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "products" "divider" "prizes";
     padding: 16px;
     gap: 12px;
   }
