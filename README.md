@@ -18,7 +18,7 @@
 | [06](ex06/) | Các món ngon Hà Nội | Bảng dữ liệu, tiêu đề cột |
 | [07](ex07/) | Khuyến mãi Double Rich | Grid hai cột, ảnh nổi, responsive |
 | [08](ex08/) | Ai? Cái gì? Ở đâu? | Sidebar, liên kết neo, lưới bài viết |
-| [09](ex09/) | Hồ sơ cá nhân trực tuyến | Grid, avatar CSS, thẻ kỹ năng |
+| [09](ex09/) | Hồ sơ cá nhân trực tuyến | Grid, avatar CSS, thẻ kỹ năng, giao diện sáng và tối |
 | [10](ex10/) | Biểu mẫu liên hệ khách hàng | HTML5 Form, Grid, kiểm tra dữ liệu |
 | [11](ex11/) | Thư viện ảnh danh thắng Việt Nam | Figure, figcaption, lưới ảnh |
 | [12](ex12/) | In lịch tờ | JavaScript Date, Intl, kiểm tra ngày |
