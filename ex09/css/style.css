@@ -4,6 +4,16 @@
   --line: #e3ebf5;
 }
 * { box-sizing: border-box; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 body {
   margin: 0;
   padding: 24px;
@@ -55,8 +65,7 @@ body {
   font-weight: 700;
 }
 
-.ky-nang,
-.lien-ket {
+.skills {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 12px;
@@ -65,14 +74,14 @@ body {
   list-style: none;
 }
 
-.ky-nang li {
+.skills li {
   padding: 4px 12px;
   border-radius: 999px;
   background: var(--line);
   color: var(--navy);
 }
 
-.lien-ket a { color: var(--blue); }
+.cot-phai a { color: var(--blue); }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 @media (max-width: 640px) {
