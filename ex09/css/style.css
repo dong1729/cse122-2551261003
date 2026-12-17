@@ -46,6 +46,7 @@ ul {
   max-width: 860px;
   margin-inline: auto;
   overflow: hidden;
+  overflow-wrap: anywhere;
   border-radius: 12px;
   background: var(--paper);
   box-shadow: 0 16px 32px rgb(20 40 60 / 12%);
@@ -87,7 +88,6 @@ ul {
   margin-top: 12px;
   font-style: normal;
   line-height: 1.9;
-  overflow-wrap: anywhere;
 }
 
 .contact-list a {
@@ -133,13 +133,73 @@ ul {
   color: var(--accent);
 }
 
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
 
 @media (max-width: 640px) {
-  body { padding: 12px; }
-  .the-cv { grid-template-columns: minmax(0, 1fr); }
-  .cot-phai { padding: 20px; }
+  body {
+    padding: 16px 12px;
+    font-size: 0.9375rem;
+  }
+
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai,
+  .cot-phai {
+    padding: 24px 20px;
+  }
+
+  .cot-trai,
+  .skills li {
+    font-size: 0.875rem;
+  }
+
+  .contact-list {
+    width: fit-content;
+    margin-inline: auto;
+    line-height: 2.2;
+  }
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0d1523;
+    --paper: #19283d;
+    --text: #edf4ff;
+    --accent: #97caff;
+    --line: #3d5674;
+    --chip: #284769;
+    --chip-text: #e0efff;
+  }
+}
+
+@media print {
+  body {
+    padding: 0;
+    background: white;
+  }
+
+  .the-cv {
+    box-shadow: none;
+  }
+
+  .cot-trai {
+    background: none;
+    color: var(--navy);
+  }
+
+  .avatar {
+    border: 2px solid currentColor;
+  }
 }
