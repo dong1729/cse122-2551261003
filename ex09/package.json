@@ -1,0 +1,9 @@
+{
+  "name": "cse122-ex09",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài 09 · Hồ sơ cá nhân trực tuyến bằng HTML và CSS",
+  "scripts": {
+    "start": "python3 -m http.server 8009 --bind 127.0.0.1"
+  }
+}
