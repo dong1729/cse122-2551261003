@@ -2,8 +2,34 @@
   --blue: #1565c0;
   --navy: #0d3f7a;
   --line: #e3ebf5;
+  --page: #eef2f9;
+  --paper: #fff;
+  --text: #222;
+  --accent: var(--blue);
+  --chip: #e3f0ff;
+  --chip-text: var(--navy);
 }
-* { box-sizing: border-box; }
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: var(--page);
+  color: var(--text);
+  font: 0.875rem/1.5rem Arial, Helvetica, sans-serif;
+}
+
+h1, h3, p, ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
 
 .visually-hidden {
   position: absolute;
@@ -14,42 +40,28 @@
   white-space: nowrap;
 }
 
-body {
-  margin: 0;
-  padding: 24px;
-  background: #edf2f8;
-  color: #22354b;
-  font: 1rem/1.6 system-ui, sans-serif;
-}
 .the-cv {
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
+  grid-template-columns: 280px 1fr;
   max-width: 860px;
   margin-inline: auto;
   overflow: hidden;
   border-radius: 12px;
-  background: white;
-  box-shadow: 0 8px 26px rgb(13 63 122 / 14%);
+  background: var(--paper);
+  box-shadow: 0 16px 32px rgb(20 40 60 / 12%);
 }
+
+/* Thông tin cá nhân */
 .cot-trai {
-  padding: 28px 20px;
+  padding: 28px 22px;
   background: linear-gradient(180deg, var(--blue), var(--navy));
-  color: white;
+  color: #fff;
+  font-size: 0.8125rem;
 }
-.cot-trai header { text-align: center; }
-.cot-trai h1 { margin: 12px 0 0; font-size: 1.5rem; }
-.cot-trai p { margin: 0; }
-.cot-trai address { font-style: normal; overflow-wrap: anywhere; }
-.cot-trai ul { padding: 0; list-style: none; }
-.cot-trai a { color: inherit; }
-.cot-phai { padding: 24px 28px; }
-.cot-phai h3 {
-  margin-block: 0 10px;
-  border-bottom: 2px solid var(--line);
-  color: var(--blue);
+
+.cot-trai header {
+  text-align: center;
 }
-.cot-phai section { margin-bottom: 18px; }
-.cot-phai p { margin: 0; }
 
 .avatar {
   display: flex;
@@ -58,31 +70,73 @@ body {
   width: 110px;
   height: 110px;
   margin-inline: auto;
-  background: white;
   border-radius: 50%;
+  background: #fff;
   color: var(--blue);
-  font-size: 2.4rem;
-  font-weight: 700;
+  font-size: 2.375rem;
+  font-weight: bold;
+}
+
+.cot-trai h1 {
+  margin-top: 12px;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.cot-trai address {
+  margin-top: 12px;
+  font-style: normal;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.contact-list a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Các mục trong hồ sơ */
+.cot-phai {
+  min-width: 0;
+  padding: 28px 30px 45px;
+}
+
+.cot-phai section {
+  margin-bottom: 16px;
+}
+
+.cot-phai h3 {
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--line);
+  color: var(--accent);
+  font-size: 1rem;
+  line-height: 1.25;
 }
 
 .skills {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 12px;
-  padding: 0;
-  margin: 0;
-  list-style: none;
+  gap: 8px;
 }
 
 .skills li {
-  padding: 4px 12px;
+  padding: 4px 14px;
   border-radius: 999px;
-  background: var(--line);
-  color: var(--navy);
+  background: var(--chip);
+  color: var(--chip-text);
+  font-size: 0.8125rem;
+  line-height: 1.0625rem;
 }
 
-.cot-phai a { color: var(--blue); }
-a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.cot-phai a {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
 
 @media (max-width: 640px) {
   body { padding: 12px; }
