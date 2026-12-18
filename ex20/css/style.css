@@ -137,3 +137,6 @@ button[aria-pressed="true"] {
     padding: 10px 4px;
   }
 }
+
+img { height: auto; }
+:root { color-scheme: dark; }
