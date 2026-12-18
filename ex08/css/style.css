@@ -1,3 +1,5 @@
+:root { --primary: #1668c1; --surface: white; }
+
 * {
   box-sizing: border-box;
 }
@@ -13,9 +15,9 @@ body {
 
 body > header {
   padding: 11px 22px;
-  background: white;
-  color: #1668c1;
-  border-bottom: 2px solid #1668c1;
+  background: var(--surface);
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
 }
 
 h1 {
@@ -26,7 +28,7 @@ h1 {
 .portal {
   display: grid;
   grid-template-columns: 210px minmax(0, 1fr);
-  background: white;
+  background: var(--surface);
   box-shadow: 0 6px 22px #24364c17;
 }
 
@@ -47,7 +49,7 @@ nav {
 }
 
 main { min-width: 0; padding: 24px 22px 16px; }
-.section-note { margin: 6px 0 0; color: #475569; }
+
 a { color: #125da8; }
 
 nav ul {
@@ -74,7 +76,7 @@ h2 {
   border-radius: 2px;
   font-size: 15px;
   font-weight: 500;
-  background: #1668c1;
+  background: var(--primary);
   color: white;
 }
 
@@ -88,7 +90,7 @@ article {
 
 h3 {
   margin: 0 0 4px;
-  color: #1668c1;
+  color: var(--primary);
   font-size: 15px;
 }
 
@@ -143,4 +145,12 @@ a:focus-visible {
   article img {
     width: min(100%, 140px);
   }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --surface: #192739; }
+  body { background: #101a26; color: #eef5ff; }
+  nav { background: #223044; }
+  .nav-title, h3, body > header, a { color: #a8d5ff; }
+  a:focus-visible { outline-color: currentColor; }
 }
