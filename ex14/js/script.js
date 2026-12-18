@@ -16,7 +16,9 @@ wonders.forEach(({ name, image, description }, index) => {
   photo.width = 320;
   photo.height = 150;
   photo.decoding = "async";
-  if (index >= 3) photo.loading = "lazy";
+  if (index >= 3 && window.matchMedia("(max-width: 540px)").matches) {
+    photo.loading = "lazy";
+  }
   photo.src = "images/" + image;
   photo.alt = name;
   const heading = document.createElement("h2");
