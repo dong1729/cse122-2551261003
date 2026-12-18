@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hiệu ứng ảnh · Bài 20</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <main>
+      <svg width="0" height="0" aria-hidden="true">
+        <filter id="song">
+          <feTurbulence
+            baseFrequency=".015 .07"
+            numOctaves="2"
+            result="waves"
+          />
+          <feDisplacementMap in="SourceGraphic" in2="waves" scale="22" />
+        </filter>
+      </svg>
+      <div class="khung-anh">
+        <img data-effect="Gray" src="images/rose.gif" alt="Hoa hồng" />
+        <h1>Special For You</h1>
+      </div>
+      <div class="thanh-nut">
+        <button type="button" aria-pressed="true">Gray</button
+        ><button type="button" aria-pressed="false">Xray</button
+        ><button type="button" aria-pressed="false">Invert</button
+        ><button type="button" aria-pressed="false">Flip H</button
+        ><button type="button" aria-pressed="false">FlipV</button
+        ><button type="button" aria-pressed="false">Glow</button
+        ><button type="button" aria-pressed="false">Shadow</button
+        ><button type="button" aria-pressed="false">Bold Shadow</button
+        ><button type="button" aria-pressed="false">DropShadow</button
+        ><button type="button" aria-pressed="false">Blur</button
+        ><button type="button" aria-pressed="false">Wave</button
+        ><button type="button" aria-pressed="false">Mask</button
+        ><button type="button" aria-pressed="false">Alpha</button>
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>
