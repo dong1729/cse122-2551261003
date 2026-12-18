@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-15%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-16%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -24,6 +24,7 @@
 | [12](ex12/) | In lịch tờ | JavaScript Date, Intl, kiểm tra ngày |
 | [13](ex13/) | Đồng hồ số điện tử | Date, setInterval, ảnh GIF LED |
 | [14](ex14/) | Sáu kỳ quan thiên nhiên Việt Nam | JavaScript, Grid |
+| [15](ex15/) | Máy tính bỏ túi | CSS Grid, JavaScript |
 | [25](ex25/) | Du lịch | Bootstrap Navbar, Grid, Card |
 
 ## ▶️ Chạy trên máy
