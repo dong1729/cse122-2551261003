@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-25%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-26%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -35,6 +35,7 @@
 | [23](ex23/) | Thư viện ảnh — Hiệu ứng Hover | Grid, transform |
 | [24](ex24/) | Bảng giá khoá học | CSS Grid, Flexbox |
 | [25](ex25/) | Du lịch | Bootstrap Navbar, Grid, Card |
+| [26](ex26/) | Đăng ký Câu lạc bộ Lập trình Web | Bootstrap 6, Validation |
 
 ## ▶️ Chạy trên máy
 
