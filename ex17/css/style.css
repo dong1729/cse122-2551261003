@@ -123,3 +123,11 @@ button {
     color: #fca5a5;
   }
 }
+
+button { min-height: 44px; }
+output { display: block; margin-top: 12px; }
+output:empty { display: none; }
+@media (prefers-color-scheme: dark) {
+  input:not(.ok):not(.loi) { color-scheme: dark; }
+  input.ok, input.loi { color: #172033; }
+}
