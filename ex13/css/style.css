@@ -1,9 +1,10 @@
 * { box-sizing: border-box; }
+:root { --ink: #22354b; --accent: #9a2425; }
 body {
   margin: 0;
   padding: 24px 12px;
   background: #edf2f8;
-  color: #22354b;
+  color: var(--ink);
   text-align: center;
   font: 1rem/1.5 system-ui, sans-serif;
 }
@@ -21,11 +22,11 @@ h1 { margin: 0 0 16px; }
 .dong-ho img { display: block; height: auto; min-width: 0; }
 .chu-so { width: clamp(20px, 11vw, 48px); }
 .hai-cham { width: clamp(6px, 3.5vw, 16px); }
-#loi-chao { color: #9a2425; font-style: italic; }
+#loi-chao { color: var(--accent); font-style: italic; }
 
 @media (prefers-color-scheme: dark) {
-  :root { color-scheme: dark; }
-  body { background: #0f172a; color: #f1f5f9; }
-  #loi-chao { color: #fca5a5; }
+  :root { color-scheme: dark; --ink: #f1f5f9; --accent: #fca5a5; }
+  :root { --ink: #22354b; --accent: #9a2425; }
+body { background: #0f172a; }
 }
 @media (max-width: 380px) { h1 { font-size: 1.4rem; } }
