@@ -5,3 +5,31 @@
   height: 360px;
   object-fit: cover;
 }
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.35rem;
+  }
+  main {
+    margin-block: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@media (max-width: 560px) {
+  .carousel-item .position-absolute {
+    width: 90%;
+  }
+  .nav-link {
+    padding-inline: 8px;
+  }
+}
