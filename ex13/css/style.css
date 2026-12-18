@@ -26,7 +26,6 @@ h1 { margin: 0 0 16px; }
 
 @media (prefers-color-scheme: dark) {
   :root { color-scheme: dark; --ink: #f1f5f9; --accent: #fca5a5; }
-  :root { --ink: #22354b; --accent: #9a2425; }
-body { background: #0f172a; }
+  body { background: #0f172a; }
 }
 @media (max-width: 380px) { h1 { font-size: 1.4rem; } }
