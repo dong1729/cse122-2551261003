@@ -5,5 +5,13 @@
   "description": "Bài 09 · Hồ sơ cá nhân trực tuyến bằng HTML và CSS",
   "scripts": {
     "start": "python3 -m http.server 8009 --bind 127.0.0.1"
-  }
+  },
+  "author": "Nguyễn Hoà Đông",
+  "keywords": [
+    "cv",
+    "html",
+    "css",
+    "cse122"
+  ],
+  "license": "UNLICENSED"
 }

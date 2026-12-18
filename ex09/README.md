@@ -17,7 +17,7 @@ Trang CV của Nguyễn Văn An, sinh viên CNTT khóa 67. Hồ sơ dùng HTML v
 
 Mở [index.html](index.html) trên máy bằng Cốc Cốc. Giữ [css/style.css](css/style.css) đúng vị trí để trang nạp được giao diện. Hai ảnh trong `images/` chỉ dùng để minh họa README.
 
-Nếu máy đã có npm và Python 3, có thể chạy `npm start` trong thư mục `ex09/`, rồi mở [127.0.0.1:8009](http://127.0.0.1:8009/). Dừng máy chủ bằng `Ctrl+C`.
+Nếu máy đã có npm và Python 3, có thể chạy `npm start` trong thư mục `ex09/`, rồi mở `127.0.0.1:8009`. Dừng máy chủ bằng `Ctrl+C`.
 
 ## Bố cục theo đề
 
