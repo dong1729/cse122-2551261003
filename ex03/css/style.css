@@ -16,8 +16,10 @@ body {
   align-items: center;
 }
 
+main { width: min(100%, 876px); }
+
 .bai-viet {
-  width: 820px;
+  width: 100%;
   max-width: calc(100% - 56px);
   padding: 28px;
   background: rgba(255, 255, 255, 0.95);
