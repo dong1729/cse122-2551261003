@@ -52,3 +52,7 @@ header,
 
 #report .card-header { color: #172033; }
 #new { max-width: calc(100vw - 32px); }
+
+/* Keep white navigation labels readable when Bootstrap inverts its palette. */
+aside.sidebar.bg-inverse { background-color: #212529 !important; }
+.sidebar .nav-link:focus-visible { outline-offset: -3px; }
