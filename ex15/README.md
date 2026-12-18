@@ -19,4 +19,4 @@ Bộ tính đọc từng số và toán tử theo thứ tự ưu tiên. Kết qu
 
 Nguyễn Hoà Đông · 2551261003. Thử 2(3+4) để kiểm tra phép nhân ngầm. Với 7÷0, nhấn Backspace rồi nhập 2 để sửa phép tính mà không xoá cả dòng.
 
-Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex15`, chạy `python3 -m http.server 8000` rồi mở `http://localhost:8000/`. Không cần cài thư viện.
+Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex15`, chạy `python3 -m http.server 8000` rồi nhập `localhost:8000` vào thanh địa chỉ Cốc Cốc. Không cần cài thư viện.
