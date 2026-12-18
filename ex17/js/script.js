@@ -24,11 +24,12 @@ fields.forEach((field, i) =>
   field.addEventListener("input", () => {
     statusLine.value = "";
     validate(field, i);
-    if (i === 2 && fields[3].className) validate(fields[3], 3);
+    if (i === 2 && (fields[3].value || fields[3].className)) validate(fields[3], 3);
   }),
 );
 form.addEventListener("submit", (event) => {
   event.preventDefault();
+  statusLine.value = "";
   const invalid = fields.map(validate).indexOf(false);
   if (invalid >= 0) fields[invalid].focus();
   else
