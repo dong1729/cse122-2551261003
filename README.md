@@ -48,3 +48,9 @@
 3. Mở `index.html` bằng Cốc Cốc hoặc chạy qua Live Server trong VS Code.
 
 Giữ nguyên các thư mục `css/` và `images/` để trình duyệt tải đúng tệp. Bảng trên theo dõi mã nguồn trong kho. Xem điểm và trạng thái nộp trên [KTZSmartLMS](https://vietcodedi.id.vn/student/assignments).
+
+### Chạy toàn bộ bài trên máy
+
+Nếu máy đã có npm và Python 3, chạy `npm run serve` tại thư mục gốc. Mở `127.0.0.1:8000/ex14/` hoặc thay `ex14` bằng thư mục bài muốn xem. Nhấn Ctrl+C để dừng. Các bài dùng Bootstrap cần Internet để tải thư viện từ CDN.
+
+[Liên hệ tác giả trên GitHub](https://github.com/dong1729)
