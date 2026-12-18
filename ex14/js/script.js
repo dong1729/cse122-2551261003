@@ -13,11 +13,15 @@ wonders.forEach(({ name, image, description }, index) => {
   card.tabIndex = 0;
   card.className = "the";
   const photo = document.createElement("img");
+  photo.width = 320;
+  photo.height = 150;
   photo.decoding = "async";
   if (index >= 3) photo.loading = "lazy";
   photo.src = "images/" + image;
   photo.alt = name;
   const heading = document.createElement("h2");
+  heading.id = "wonder-" + (index + 1);
+  card.setAttribute("aria-labelledby", heading.id);
   heading.textContent = (index + 1) + ". " + name;
   const text = document.createElement("p");
   text.textContent = description;
