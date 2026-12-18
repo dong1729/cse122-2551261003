@@ -26,9 +26,13 @@ function updateClock() {
   if (greeting.textContent !== message) greeting.textContent = message;
 }
 
-document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) updateClock();
-});
+let timer;
+function syncClock() {
+  clearInterval(timer);
+  if (document.hidden) return;
+  updateClock();
+  timer = setInterval(updateClock, 1000);
+}
 
-updateClock();
-setInterval(updateClock, 1000);
+document.addEventListener("visibilitychange", syncClock);
+syncClock();
