@@ -37,6 +37,8 @@ h1 {
 }
 
 .dai-phu {
+  margin: 0;
+  font-size: 1rem;
   padding: 7px;
   background: var(--pink);
   color: var(--red);
@@ -47,9 +49,7 @@ h1 {
 .than {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
-  grid-template-areas:
-    ". divider products"
-    "prizes . .";
+  grid-template-areas: "products divider prizes";
   gap: 16px 20px;
   padding: 22px 24px;
   font-size: 0.875rem;
@@ -77,14 +77,18 @@ h1 {
   margin: 0 0 10px 12px;
 }
 
-h2 {
+.than h3 {
   margin-block: 0 6px;
   color: var(--red);
   font-size: 1.0625rem;
 }
 
-h2::before {
-  content: "□" / "";
+.than h3::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  border: 1px solid currentColor;
   margin-inline-end: 6px;
 }
 
