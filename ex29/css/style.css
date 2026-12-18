@@ -4,3 +4,32 @@ table {
 nav {
   margin-top: 16px;
 }
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.35rem;
+  }
+  main {
+    margin-block: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+header {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (max-width: 450px) {
+  .page-link {
+    padding-inline: 7px;
+  }
+}
