@@ -1,13 +1,14 @@
 const form = document.querySelector("form"),
   field = form.querySelector("input"),
   list = document.querySelector("ul");
+const counter = document.querySelector(".chan-trang");
 const tasks = [
   "Đọc chương HTML5 cơ bản",
   "Làm bài tập CSS Grid",
   "Quay video OBS nộp bài",
 ].map((name, i) => ({ name, done: i === 0 }));
 function count() {
-  document.querySelector("footer").textContent =
+  counter.textContent =
     "Còn " +
     tasks.filter((task) => !task.done).length +
     " việc chưa hoàn thành";
@@ -35,9 +36,10 @@ function add(task) {
   });
   remove.addEventListener("click", () => {
     tasks.splice(tasks.indexOf(task), 1);
+    const neighbor = row.nextElementSibling ?? row.previousElementSibling;
     row.remove();
     count();
-    field.focus();
+    (neighbor?.querySelector(".nut-xoa") ?? field).focus();
   });
   label.append(box, title);
   row.addEventListener("click", (event) => {
