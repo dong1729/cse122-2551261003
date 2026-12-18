@@ -14,12 +14,12 @@
     <main class="container">
       <h1 class="text-center fg-primary fw-bold">Khám phá điểm đến</h1>
       <div
-        id="trinh"
+        id="trinh" role="region" aria-label="Ảnh ba điểm đến"
         class="carousel carousel-overlay slide rounded overflow-hidden shadow"
       >
         <div class="carousel-inner">
           <div class="carousel-item position-relative active">
-            <img
+            <img width="1280" height="421"
               decoding="async"
               class="d-block w-100"
               src="images/1-vinh-ha-long.jpg"
@@ -33,7 +33,7 @@
             </div>
           </div>
           <div class="carousel-item position-relative">
-            <img
+            <img width="960" height="640"
               decoding="async"
               class="d-block w-100"
               src="images/2-son-doong.jpg"
@@ -47,7 +47,7 @@
             </div>
           </div>
           <div class="carousel-item position-relative">
-            <img
+            <img width="960" height="641"
               decoding="async"
               class="d-block w-100"
               src="images/3-thac-ban-gioc.jpg"
@@ -114,7 +114,7 @@
               class="nav-link active"
               role="tab"
               aria-selected="true"
-              id="tab1"
+              id="tab1" aria-controls="t1"
               data-bs-toggle="tab"
               data-bs-target="#t1"
             >
@@ -127,7 +127,7 @@
               class="nav-link"
               role="tab"
               aria-selected="false"
-              id="tab2"
+              id="tab2" aria-controls="t2"
               data-bs-toggle="tab"
               data-bs-target="#t2"
             >
@@ -140,7 +140,7 @@
               class="nav-link"
               role="tab"
               aria-selected="false"
-              id="tab3"
+              id="tab3" aria-controls="t3"
               data-bs-toggle="tab"
               data-bs-target="#t3"
             >
@@ -153,17 +153,17 @@
         <div
           class="tab-pane show active"
           role="tabpanel"
-          id="t1"
+          id="t1" tabindex="0"
           aria-labelledby="tab1"
         >
           Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu
           chuẩn 4 sao.
         </div>
-        <div class="tab-pane" role="tabpanel" id="t2" aria-labelledby="tab2">
+        <div class="tab-pane" role="tabpanel" id="t2" tabindex="0" aria-labelledby="tab2">
           Ngày 1: Hà Nội - Hạ Long. Ngày 2: Quảng Bình - Sơn Đoòng. Ngày 3: Cao
           Bằng - Bản Giốc.
         </div>
-        <div class="tab-pane" role="tabpanel" id="t3" aria-labelledby="tab3">
+        <div class="tab-pane" role="tabpanel" id="t3" tabindex="0" aria-labelledby="tab3">
           Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe
           đưa đón).
         </div>
