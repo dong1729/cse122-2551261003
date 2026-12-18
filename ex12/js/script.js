@@ -18,6 +18,10 @@ form.elements.month.value = now.getMonth() + 1;
 form.elements.year.value = now.getFullYear();
 showDate(now);
 
+form.addEventListener("input", () => {
+  error.textContent = "";
+});
+
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   const day = form.elements.day.valueAsNumber;
