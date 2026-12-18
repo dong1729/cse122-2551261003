@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-21%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-22%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -30,6 +30,7 @@
 | [18](ex18/) | Bông điên điển | Grid, CSS Columns |
 | [19](ex19/) | Mũi Né – Huyền bí và quyến rũ | Grid, text-shadow |
 | [20](ex20/) | Hiệu ứng ảnh | CSS Filter, SVG, DOM |
+| [21](ex21/) | Hệ thống bài tập Lập trình Web | CSS Grid Areas |
 | [25](ex25/) | Du lịch | Bootstrap Navbar, Grid, Card |
 
 ## ▶️ Chạy trên máy
