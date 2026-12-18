@@ -73,6 +73,7 @@ function press(key) {
     output.scrollLeft = output.scrollWidth;
     return;
   } else {
+    if (done && key === ')') return;
     if (done) expression = '+−×÷%'.includes(key) ? output.value : '';
     done = false;
     if (expression.length >= 100) return;
@@ -104,7 +105,7 @@ document.querySelector('.keypad').addEventListener('click', event => {
 });
 
 document.addEventListener('keydown', event => {
-  if (event.ctrlKey || event.altKey || event.metaKey) return;
+  if (event.isComposing || event.ctrlKey || event.altKey || event.metaKey) return;
   if (event.key === 'Enter' && event.target.matches('button:focus-visible')) return;
   const aliases = { Enter: '=', Escape: 'C', c: 'C', '*': '×', '/': '÷', '-': '−', ',': '.' };
   const key = aliases[event.key] || event.key;
