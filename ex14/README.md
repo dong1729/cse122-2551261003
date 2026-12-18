@@ -21,3 +21,9 @@ Truy cập `127.0.0.1:8000` và nhấn Ctrl+C để dừng máy chủ.
 [index.html](index.html) · [css/style.css](css/style.css) · [js/script.js](js/script.js)
 
 Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường của các tệp khi chuyển máy.
+
+## Sử dụng và kiểm tra
+
+Dùng Tab di chuyển qua sáu thẻ theo thứ tự. Đổi chiều rộng qua 800 và 540 px để xem lưới ba, hai và một cột. Ảnh hàng dưới được phép tải trễ.
+
+Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex14`, chạy `python3 -m http.server 8000` rồi mở `http://localhost:8000/`. Không cần cài thư viện.
