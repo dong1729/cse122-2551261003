@@ -104,7 +104,8 @@ button {
     background: #111827;
     color: #e5e7eb;
   }
-  .panel {
+  .plan span { color: #c7d2fe; }
+  .plan, [popover] {
     background: #1e293b;
     color: #f8fafc;
   }
