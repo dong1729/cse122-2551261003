@@ -49,3 +49,6 @@ header,
     align-content: start;
   }
 }
+
+#report .card-header { color: #172033; }
+#new { max-width: calc(100vw - 32px); }
