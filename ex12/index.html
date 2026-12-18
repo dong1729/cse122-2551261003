@@ -18,18 +18,18 @@
       <p class="chao" id="loi-chao"></p>
       <form id="form-lich">
         <label>Ngày
-          <input id="day" name="day" type="number" min="1" max="31" step="1" required />
+          <input id="day" name="day" type="number" aria-describedby="date-error" min="1" max="31" step="1" required />
         </label>
         <label>Tháng
-          <input id="month" name="month" type="number" min="1" max="12" step="1" required />
+          <input id="month" name="month" type="number" aria-describedby="date-error" min="1" max="12" step="1" required />
         </label>
         <label>Năm
-          <input id="year" name="year" type="number" min="1" max="9999" step="1" required />
+          <input id="year" name="year" type="number" aria-describedby="date-error" min="1" max="9999" step="1" required />
         </label>
         <button type="submit">In lịch</button>
       </form>
       <p id="date-error" role="alert"></p>
     </main>
-    <script src="js/script.js"></script>
+    <script defer src="js/script.js"></script>
   </body>
 </html>

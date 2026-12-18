@@ -1,19 +1,24 @@
+const greeting = document.querySelector("#loi-chao");
+const weekdayText = document.querySelector(".thu");
+const dayText = document.querySelector(".ngay");
+const monthText = document.querySelector(".thang");
+const yearText = document.querySelector(".nam");
 const form = document.querySelector("#form-lich");
 const error = document.querySelector("#date-error");
 const weekday = new Intl.DateTimeFormat("vi-VN", { weekday: "long" });
 
 function showDate(date) {
-  document.querySelector(".nam").textContent = date.getFullYear();
-  document.querySelector(".thang").textContent = "Tháng " + (date.getMonth() + 1);
-  document.querySelector(".ngay").textContent = date.getDate();
-  document.querySelector(".thu").textContent = weekday.format(date);
+  yearText.textContent = date.getFullYear();
+  monthText.textContent = "Tháng " + (date.getMonth() + 1);
+  dayText.textContent = date.getDate();
+  weekdayText.textContent = weekday.format(date);
 }
 
 const now = new Date();
 function refreshGreeting() {
   const hour = new Date().getHours();
   const period = hour < 12 ? "sáng" : hour < 18 ? "chiều" : "tối";
-  document.querySelector("#loi-chao").textContent = "Chào buổi " + period + "!";
+  greeting.textContent = "Chào buổi " + period + "!";
 }
 refreshGreeting();
 setInterval(refreshGreeting, 60000);
@@ -25,6 +30,7 @@ form.elements.year.value = now.getFullYear();
 showDate(now);
 
 form.addEventListener("input", () => {
+  form.elements.day.removeAttribute("aria-invalid");
   error.textContent = "";
 });
 
@@ -38,10 +44,13 @@ form.addEventListener("submit", (event) => {
   date.setFullYear(year, month - 1, day);
 
   if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) {
+    form.elements.day.setAttribute("aria-invalid", "true");
+    form.elements.day.focus();
     error.textContent = "Ngày không tồn tại trong tháng và năm đã nhập.";
     return;
   }
 
+  form.elements.day.removeAttribute("aria-invalid");
   error.textContent = "";
   showDate(date);
 });
