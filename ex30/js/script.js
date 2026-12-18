@@ -1,0 +1,28 @@
+const form = document.querySelector("#new"),
+  field = document.querySelector("#title");
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  if (!field.value.trim()) {
+    field.value = "";
+    field.reportValidity();
+    return;
+  }
+  const task = document.createElement("li");
+  task.textContent = field.value.trim();
+  document.querySelector("#tasks").append(task);
+  form.reset();
+  form.hidePopover();
+});
+const menu = document.querySelectorAll(".nav-link");
+menu.forEach((link) =>
+  link.addEventListener("click", () => {
+    menu.forEach((item) => {
+      const current = item === link;
+      for (const token of ["active", "bg-primary", "rounded"])
+        item.classList.toggle(token, current);
+      item.classList.toggle("fg-opacity-50", !current);
+      if (current) item.setAttribute("aria-current", "page");
+      else item.removeAttribute("aria-current");
+    });
+  }),
+);
