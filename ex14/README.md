@@ -26,4 +26,4 @@ Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường củ
 
 Dùng Tab di chuyển qua sáu thẻ theo thứ tự. Đổi chiều rộng qua 800 và 540 px để xem lưới ba, hai và một cột. Ảnh hàng dưới được phép tải trễ.
 
-Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex14`, chạy `python3 -m http.server 8000` rồi mở `http://localhost:8000/`. Không cần cài thư viện.
+Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex14`, chạy `python3 -m http.server 8000` rồi nhập `localhost:8000` vào thanh địa chỉ Cốc Cốc. Không cần cài thư viện.
