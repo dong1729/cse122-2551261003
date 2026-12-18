@@ -22,3 +22,10 @@ h1 { margin: 0 0 16px; }
 .chu-so { width: clamp(20px, 11vw, 48px); }
 .hai-cham { width: clamp(6px, 3.5vw, 16px); }
 #loi-chao { color: #9a2425; font-style: italic; }
+
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  body { background: #0f172a; color: #f1f5f9; }
+  #loi-chao { color: #fca5a5; }
+}
+@media (max-width: 380px) { h1 { font-size: 1.4rem; } }
