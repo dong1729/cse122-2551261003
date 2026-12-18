@@ -26,4 +26,4 @@ Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường củ
 
 So sánh giờ với đồng hồ hệ thống. Khi đổi tab, bộ đếm tạm dừng và đồng bộ ngay khi quay lại. Sáu chữ số và hai dấu hai chấm dùng ảnh cục bộ, thời gian đầy đủ có trong nhãn trợ năng.
 
-Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex13`, chạy `python3 -m http.server 8000` rồi mở `http://localhost:8000/`. Không cần cài thư viện.
+Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex13`, chạy `python3 -m http.server 8000` rồi nhập `localhost:8000` vào thanh địa chỉ Cốc Cốc. Không cần cài thư viện.
