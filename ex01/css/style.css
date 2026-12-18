@@ -15,7 +15,7 @@ body {
   font-size: 16px;
 }
 
-/* Khung bao quanh bai tho */
+/* Khung thơ */
 .khung-tho {
   width: 100%;
   max-width: 640px;
@@ -34,15 +34,15 @@ h1 {
   background-color: #ffd9e6;
 }
 
-/* Dinh dang chung cho ba kho tho */
-p {
+
+.khung-tho p {
   margin: 16px 0;
   color: var(--poem-blue);
   font-style: italic;
   line-height: 1.7;
 }
 
-/* Kho tho thu hai co mau do */
+
 .do {
   color: var(--poem-red);
 }
