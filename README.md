@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-28%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-29%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -38,6 +38,7 @@
 | [26](ex26/) | Đăng ký Câu lạc bộ Lập trình Web | Bootstrap 6, Validation |
 | [27](ex27/) | Danh lam thắng cảnh | Bootstrap 6, Dialog, Accordion |
 | [28](ex28/) | Khám phá điểm đến | Bootstrap 6, Carousel, Tabs |
+| [29](ex29/) | Bảng kết quả học tập | Bootstrap 6, Pagination |
 
 ## ▶️ Chạy trên máy
 
