@@ -60,8 +60,8 @@ textarea {
 }
 
 textarea { resize: vertical; }
-.dong-dong-y, .dong-nut { display: flex; align-items: center; gap: 10px; }
-.dong-nut { flex-wrap: wrap; }
+.consent-row, .actions { display: flex; align-items: center; gap: 10px; }
+.actions { flex-wrap: wrap; }
 
 button {
   padding: 9px 14px;
@@ -82,4 +82,10 @@ form output:empty { display: none; }
   body { padding: 12px; }
   header, form { padding: 16px; }
   .dong-2-cot { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --ink: #f1f5f9; --gray: #475569; }
+  body { background: #0f172a; }
+  .the-form, input, select, textarea { background: #1e293b; }
 }

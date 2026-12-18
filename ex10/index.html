@@ -28,7 +28,7 @@
           <div class="dong-2-cot">
             <div>
               <label for="phone">Số điện thoại</label>
-              <input id="phone" name="phone" type="tel" autocomplete="tel" />
+              <input id="phone" name="phone" type="tel" pattern="[+]?[0-9]{8,15}" maxlength="16" title="Nhập 8 đến 15 chữ số, có thể bắt đầu bằng +" autocomplete="tel" />
             </div>
             <div>
               <label for="topic">Chủ đề</label>
@@ -44,15 +44,15 @@
             <label for="message">Nội dung</label>
             <textarea id="message" name="message" rows="4" required></textarea>
           </div>
-          <label class="dong-dong-y" for="consent">
+          <label class="consent-row">
             <input id="consent" name="consent" type="checkbox" />
             Tôi đồng ý nhận email phản hồi.
           </label>
-          <div class="dong-nut">
+          <div class="actions">
             <button type="submit">Gửi liên hệ</button>
             <button type="reset">Nhập lại</button>
           </div>
-          <output id="contact-status" role="status"></output>
+          <output id="contact-status" role="status" aria-live="polite"></output>
         </form>
       </article>
     </main>
