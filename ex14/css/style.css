@@ -50,3 +50,11 @@ h1 { margin: 0; font-size: 1.6rem; }
   body { margin: 0; }
   .luoi-ky-quan { grid-template-columns: 1fr; padding: 16px; }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --line: #475569; }
+  body { background: #0f172a; color: #f1f5f9; }
+  .the { background: #1e293b; }
+  .the h2, .dan-nhap { color: #86efac; }
+}
+.the:hover, .the:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
