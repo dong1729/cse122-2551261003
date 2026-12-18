@@ -1,4 +1,4 @@
-:root { --page: #0f172a; --card: #1e293b; --muted: #94a3b8; }
+:root { color-scheme: dark; --ink: #e2e8f0; --page: #0f172a; --card: #1e293b; --muted: #94a3b8; }
 
 * { box-sizing: border-box; }
 
@@ -6,7 +6,7 @@ body {
   margin: 0;
   padding-inline: 16px;
   background: var(--page);
-  color: #e2e8f0;
+  color: var(--ink);
   font: 1rem/1.5 system-ui, sans-serif;
 }
 
@@ -50,3 +50,5 @@ figcaption { padding: 10px 14px; font-weight: 600; }
   .luoi-anh { grid-template-columns: minmax(0, 1fr); }
   .thu-vien { padding-inline: 12px; }
 }
+
+figure:hover, figure:focus-visible { outline: 3px solid #38bdf8; outline-offset: 3px; }
