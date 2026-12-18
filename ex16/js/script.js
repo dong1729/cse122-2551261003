@@ -40,6 +40,9 @@ function add(task) {
     field.focus();
   });
   label.append(box, title);
+  row.addEventListener("click", (event) => {
+    if (event.target === row) box.click();
+  });
   row.append(label, remove);
   list.append(row);
 }
