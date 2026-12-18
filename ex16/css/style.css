@@ -137,3 +137,11 @@ label {
     padding-inline: 10px;
   }
 }
+
+form input, form button, .nut-xoa { min-height: 44px; }
+li { cursor: pointer; }
+li:focus-within { outline: 2px solid #a78bfa; }
+@media (prefers-color-scheme: dark) {
+  form input { color-scheme: dark; }
+  li { border-color: #64748b; }
+}
