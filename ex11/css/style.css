@@ -1,8 +1,11 @@
+:root { --page: #0f172a; --card: #1e293b; --muted: #94a3b8; }
+
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  background: #0f172a;
+  padding-inline: 16px;
+  background: var(--page);
   color: #e2e8f0;
   font: 1rem/1.5 system-ui, sans-serif;
 }
@@ -10,12 +13,12 @@ body {
 .thu-vien {
   width: min(100%, 1000px);
   margin: 0 auto;
-  padding: 24px 18px;
+  padding: 30px 0;
 }
 
-header { margin-bottom: 24px; }
-h1 { margin: 0; font-size: clamp(1.5rem, 4vw, 2.25rem); }
-header p { margin: 6px 0 0; color: #94a3b8; }
+header { text-align: center; margin-bottom: 24px; }
+h1 { margin: 0; font-size: 1.625rem; }
+header p { margin: 8px 0 0; font-size: 0.875rem; color: var(--muted); }
 
 .luoi-anh {
   display: grid;
@@ -27,7 +30,7 @@ figure {
   margin: 0;
   overflow: hidden;
   border-radius: 10px;
-  background: #1e293b;
+  background: var(--card);
 }
 
 figure img {
@@ -39,11 +42,11 @@ figure img {
 
 figcaption { padding: 10px 14px; font-weight: 600; }
 
-@media (max-width: 720px) {
+@media (max-width: 800px) {
   .luoi-anh { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-@media (max-width: 440px) {
+@media (max-width: 520px) {
   .luoi-anh { grid-template-columns: minmax(0, 1fr); }
   .thu-vien { padding-inline: 12px; }
 }
