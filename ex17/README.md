@@ -1,0 +1,9 @@
+# 17 · Đăng ký tài khoản
+
+![Giao diện máy tính](images/preview.jpg)
+
+**HTML5, JavaScript** · Nguyễn Hoà Đông · 2551261003
+
+Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem bố cục điện thoại.
+
+Thử tên một ký tự, email thiếu tên miền và mật khẩu dưới sáu ký tự. Sau khi xác nhận đúng, sửa lại mật khẩu để kiểm tra lỗi khớp. Dữ liệu chỉ được kiểm tra trên máy.
