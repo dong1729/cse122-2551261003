@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-18%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-19%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -27,6 +27,7 @@
 | [15](ex15/) | Máy tính bỏ túi | CSS Grid, JavaScript |
 | [16](ex16/) | Danh sách việc cần làm | DOM, Flexbox |
 | [17](ex17/) | Đăng ký tài khoản | HTML5, JavaScript |
+| [18](ex18/) | Bông điên điển | Grid, CSS Columns |
 | [25](ex25/) | Du lịch | Bootstrap Navbar, Grid, Card |
 
 ## ▶️ Chạy trên máy
