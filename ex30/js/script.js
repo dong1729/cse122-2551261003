@@ -1,6 +1,8 @@
+const tasks = document.querySelector("#tasks");
 const form = document.querySelector("#new"),
   field = document.querySelector("#title");
-form.addEventListener("submit", (e) => {
+function addTask(e) {
+  if (!tasks || !field) return;
   e.preventDefault();
   if (!field.value.trim()) {
     field.value = "";
@@ -9,10 +11,11 @@ form.addEventListener("submit", (e) => {
   }
   const task = document.createElement("li");
   task.textContent = field.value.trim();
-  document.querySelector("#tasks").append(task);
+  tasks.append(task);
   form.reset();
   form.hidePopover();
-});
+}
+form?.addEventListener("submit", addTask);
 const menu = document.querySelectorAll(".nav-link");
 menu.forEach((link) =>
   link.addEventListener("click", () => {
