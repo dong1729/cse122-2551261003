@@ -1,0 +1,7 @@
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+h2 {
+  margin-bottom: 24px;
+}
