@@ -108,3 +108,32 @@ button[aria-pressed="true"] {
 [data-effect="Alpha"] {
   filter: opacity(0.45);
 }
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.35rem;
+  }
+  main {
+    margin-block: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@media (max-width: 540px) {
+  .thanh-nut {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  button {
+    padding: 10px 4px;
+  }
+}
