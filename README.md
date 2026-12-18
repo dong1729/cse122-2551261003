@@ -4,7 +4,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26)
 ![CSS](https://img.shields.io/badge/CSS-Responsive-1572B6)
-![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-24%2F30-16855B)
+![Tiến độ mã nguồn](https://img.shields.io/badge/Bài%20có%20mã%20nguồn-25%2F30-16855B)
 
 ## 📚 Mở bài thực hành
 
@@ -33,6 +33,7 @@
 | [21](ex21/) | Hệ thống bài tập Lập trình Web | CSS Grid Areas |
 | [22](ex22/) | Chế độ Tối / Sáng | CSS Variables, JavaScript |
 | [23](ex23/) | Thư viện ảnh — Hiệu ứng Hover | Grid, transform |
+| [24](ex24/) | Bảng giá khoá học | CSS Grid, Flexbox |
 | [25](ex25/) | Du lịch | Bootstrap Navbar, Grid, Card |
 
 ## ▶️ Chạy trên máy
