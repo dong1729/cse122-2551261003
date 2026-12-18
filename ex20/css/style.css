@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #172033;
+  background: #f6f8fc;
+}
+img {
+  max-width: 100%;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+h1,
+h2,
+p {
+  margin: 0 0 0.7em;
+}
+main {
+  width: min(960px, 94%);
+  margin: 3rem auto;
+}
+body {
+  background: #090c10;
+}
+.khung-anh {
+  width: min(510px, 100%);
+  margin: auto;
+  text-align: center;
+  background: #1c2226;
+  border-radius: 12px;
+  padding: 24px;
+}
+img {
+  transition:
+    filter 0.35s,
+    transform 0.35s;
+  max-height: 340px;
+}
+h1 {
+  background: linear-gradient(#fff, #facc15, #fff0ac);
+  background-clip: text;
+  color: transparent;
+  font: italic 30px Georgia;
+  margin: 12px 0 0;
+}
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 24px auto;
+}
+button {
+  background: #242930;
+  color: white;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 7px;
+}
+button[aria-pressed="true"] {
+  background: #0d6efd;
+}
+[data-effect="Gray"] {
+  filter: grayscale(1);
+}
+[data-effect="Xray"] {
+  filter: grayscale(1) invert(1);
+}
+[data-effect="Invert"] {
+  filter: invert(1);
+}
+[data-effect="Flip H"] {
+  transform: scaleX(-1);
+}
+[data-effect="FlipV"] {
+  transform: scaleY(-1);
+}
+[data-effect="Glow"] {
+  filter: drop-shadow(0 0 12px gold);
+}
+[data-effect="Shadow"] {
+  box-shadow: 6px 6px 15px #000;
+}
+[data-effect="Bold Shadow"] {
+  box-shadow: 10px 10px #000;
+}
+[data-effect="DropShadow"] {
+  filter: drop-shadow(6px 6px 3px #000);
+}
+[data-effect="Blur"] {
+  filter: blur(4px);
+}
+[data-effect="Wave"] {
+  filter: url(#song);
+}
+[data-effect="Mask"] {
+  mask-image: radial-gradient(black 35%, transparent 70%);
+}
+[data-effect="Alpha"] {
+  filter: opacity(0.45);
+}
