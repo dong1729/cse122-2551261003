@@ -21,3 +21,7 @@ Truy cập `127.0.0.1:8000` và nhấn Ctrl+C để dừng máy chủ.
 [index.html](index.html) · [css/style.css](css/style.css) · [js/contact.js](js/contact.js)
 
 Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường của các tệp khi chuyển máy.
+
+## Cách sử dụng
+
+Họ tên, email, chủ đề và nội dung là bắt buộc. Email dùng kiểm tra HTML5. Điện thoại có thể bỏ trống hoặc nhập 8–15 chữ số, cho phép dấu + ở đầu. Nhập lại xoá trạng thái kiểm tra. Hai lớp the-form và dong-2-cot giữ đúng bảng thông số PDF.
