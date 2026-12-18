@@ -13,7 +13,7 @@
         <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
         <label for="name">Họ và tên</label
         ><input
-          id="name"
+          id="name" minlength="2"
           type="text"
           autocomplete="name"
           aria-describedby="name-help"
@@ -31,7 +31,7 @@
         <div class="tb" id="email-help" aria-live="polite"></div>
         <label for="password">Mật khẩu</label
         ><input
-          id="password"
+          id="password" minlength="6"
           type="password"
           autocomplete="new-password"
           aria-describedby="password-help"
@@ -47,7 +47,7 @@
           required
         />
         <div class="tb" id="confirm-help" aria-live="polite"></div>
-        <button type="submit">Đăng ký</button><output></output>
+        <button type="submit">Đăng ký</button><output aria-live="polite"></output>
       </form>
     </main>
     <script src="js/script.js"></script>
