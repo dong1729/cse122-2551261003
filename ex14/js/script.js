@@ -10,8 +10,11 @@ const wonders = [
 const gallery = document.querySelector(".luoi-ky-quan");
 wonders.forEach(({ name, image, description }, index) => {
   const card = document.createElement("article");
+  card.tabIndex = 0;
   card.className = "the";
   const photo = document.createElement("img");
+  photo.decoding = "async";
+  if (index >= 3) photo.loading = "lazy";
   photo.src = "images/" + image;
   photo.alt = name;
   const heading = document.createElement("h2");
