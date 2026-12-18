@@ -96,3 +96,44 @@ label {
   color: #b91c1c;
   padding: 5px 12px;
 }
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.35rem;
+  }
+  main {
+    margin-block: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  body.page {
+    background: #111827;
+    color: #e5e7eb;
+  }
+  .panel {
+    background: #1e293b;
+    color: #f8fafc;
+  }
+}
+@media (max-width: 480px) {
+  header,
+  form,
+  footer,
+  ul {
+    padding: 12px;
+  }
+  button {
+    padding-inline: 10px;
+  }
+}
