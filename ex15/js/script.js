@@ -74,6 +74,7 @@ function press(key) {
     return;
   } else {
     if (done) expression = '+−×÷%'.includes(key) ? output.value : '';
+    done = false;
     if (expression.length >= 100) return;
     const balance = expression.split('(').length - expression.split(')').length;
     const hasOperand = /[0-9)%]$/.test(expression);
@@ -81,6 +82,7 @@ function press(key) {
     if (key === ')' && (!hasOperand || balance <= 0)) return;
     if (key === '.' && /\.\d*$/.test(expression)) return;
     if ((key === '(' && hasOperand) || (/[)%]$/.test(expression) && /[0-9.]/.test(key))) {
+      if (expression.length >= 99) return;
       expression += '×';
     }
     expression += key;
