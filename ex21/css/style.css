@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #172033;
+  background: #f6f8fc;
+}
+img {
+  max-width: 100%;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+h1,
+h2,
+p {
+  margin: 0 0 0.7em;
+}
+main {
+  width: min(960px, 94%);
+  margin: 3rem auto;
+}
+body {
+  display: grid;
+  grid-template-columns: 200px 1fr 170px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "banner banner banner" "menu main qc";
+  min-height: 100vh;
+  background: white;
+}
+header {
+  grid-area: banner;
+  background: linear-gradient(#c62828ee, #c62828ee), url(../images/banner.jpg);
+  background-color: #c62828;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  color: white;
+  padding: 16px;
+}
+header span {
+  font: bold 26px monospace;
+}
+h1 {
+  font-size: 22px;
+  margin: 0;
+}
+nav {
+  grid-area: menu;
+  background: linear-gradient(#c62828, #8e0000);
+}
+nav a {
+  display: block;
+  padding: 16px;
+  color: white;
+  border-bottom: 1px solid #fff4;
+  text-decoration: none;
+}
+nav a:hover {
+  background: #700;
+}
+main {
+  grid-area: main;
+  margin: 20px auto;
+}
+h2 {
+  color: #c62828;
+}
+main div {
+  background: #fde68a;
+  padding: 12px;
+  color: black;
+}
+main a {
+  color: inherit;
+}
+article {
+  padding: 24px;
+  border: 1px solid #ddd;
+}
+p {
+  text-align: center;
+}
+aside {
+  grid-area: qc;
+  padding: 16px;
+}
