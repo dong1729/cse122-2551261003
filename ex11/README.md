@@ -21,3 +21,7 @@ Truy cập `127.0.0.1:8000` và nhấn Ctrl+C để dừng máy chủ.
 [index.html](index.html) · [css/style.css](css/style.css)
 
 Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường của các tệp khi chuyển máy.
+
+## Cách sử dụng
+
+Dùng Tab hoặc rê chuột để xem viền từng ảnh. Cuộn xuống để kiểm tra ba ảnh tải trì hoãn. Trình duyệt có thể tải sớm nếu ảnh ở gần khung nhìn.
