@@ -10,9 +10,15 @@ function showDate(date) {
 }
 
 const now = new Date();
-const hour = now.getHours();
-const period = hour < 12 ? "sáng" : hour < 18 ? "chiều" : "tối";
-document.querySelector("#loi-chao").textContent = "Chào buổi " + period + "!";
+function refreshGreeting() {
+  const hour = new Date().getHours();
+  const period = hour < 12 ? "sáng" : hour < 18 ? "chiều" : "tối";
+  document.querySelector("#loi-chao").textContent = "Chào buổi " + period + "!";
+}
+refreshGreeting();
+setInterval(refreshGreeting, 60000);
+document.addEventListener("visibilitychange", refreshGreeting);
+
 form.elements.day.value = now.getDate();
 form.elements.month.value = now.getMonth() + 1;
 form.elements.year.value = now.getFullYear();
