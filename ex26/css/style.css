@@ -1,0 +1,9 @@
+.club-card {
+  max-width: 720px;
+}
+legend {
+  font-size: 1rem;
+}
+#ketQua {
+  overflow-wrap: anywhere;
+}
