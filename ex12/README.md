@@ -21,3 +21,9 @@ Truy cập `127.0.0.1:8000` và nhấn Ctrl+C để dừng máy chủ.
 [index.html](index.html) · [css/style.css](css/style.css) · [js/script.js](js/script.js)
 
 Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường của các tệp khi chuyển máy.
+
+## Sử dụng và kiểm tra
+
+Nhập ngày, tháng, năm từ 1 đến 9999 rồi nhấn Enter. Thử 29/02/2000 và 29/02/1900 để phân biệt năm nhuận thế kỷ. Lời chào dùng giờ máy, độc lập với ngày tra cứu.
+
+Để chạy bằng máy chủ cục bộ, mở Terminal tại thư mục `ex12`, chạy `python3 -m http.server 8000` rồi mở `http://localhost:8000/`. Không cần cài thư viện.
