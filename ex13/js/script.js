@@ -22,8 +22,13 @@ function updateClock() {
   const time = parts.map((part) => String(part).padStart(2, "0")).join(":");
   clock.setAttribute("aria-label", "Giờ địa phương " + time);
   const period = hours < 12 ? "sáng" : hours < 18 ? "chiều" : "tối";
-  greeting.textContent = "Chào buổi " + period + "!";
+  const message = "Chào buổi " + period + "!";
+  if (greeting.textContent !== message) greeting.textContent = message;
 }
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) updateClock();
+});
 
 updateClock();
 setInterval(updateClock, 1000);
