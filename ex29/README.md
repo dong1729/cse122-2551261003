@@ -7,3 +7,14 @@
 Mở `index.html` bằng Cốc Cốc khi có Internet để tải Bootstrap 6.0.0-alpha.2 từ jsDelivr. Thu cửa sổ xuống 390 px để xem bố cục điện thoại.
 
 Cuộn ngang bảng trên điện thoại. Phân trang mô phỏng trạng thái chọn từ 1 đến 3 theo đề. Năm sinh viên mẫu được giữ nguyên.
+
+## Kiểm tra trên trình duyệt
+
+| Thao tác | Kết quả mong đợi |
+| --- | --- |
+| Đưa tiêu điểm tới bảng trên điện thoại | Cuộn ngang trong bảng mà trang không tràn |
+| Chọn trang 3 rồi Trước | Nút Sau bị khoá ở trang 3 và hoạt động lại ở trang 2 |
+
+Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex29/`.
+
+[Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
