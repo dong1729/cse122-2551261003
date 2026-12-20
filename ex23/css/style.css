@@ -1,3 +1,6 @@
+:root {
+  --focus: #f59e0b;
+}
 * {
   box-sizing: border-box;
 }
@@ -64,7 +67,7 @@ main div {
 }
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -100,5 +103,15 @@ main div {
 @media (max-width: 520px) {
   main div {
     grid-template-columns: 1fr;
+  }
+}
+
+.o-anh:focus-visible {
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .o-anh:hover img,
+  .o-anh:focus img {
+    transform: none;
   }
 }
