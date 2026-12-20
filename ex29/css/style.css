@@ -1,3 +1,6 @@
+:root {
+  --focus: #f59e0b;
+}
 table {
   white-space: nowrap;
 }
@@ -6,7 +9,7 @@ nav {
 }
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -31,5 +34,22 @@ header {
 @media (max-width: 450px) {
   .page-link {
     padding-inline: 7px;
+  }
+}
+
+.table-responsive:focus-visible {
+  outline-offset: -3px;
+}
+.page-link {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+}
+@media (max-width: 400px) {
+  .pagination {
+    flex-wrap: wrap;
+  }
+  .card .card-body {
+    padding: 12px !important;
   }
 }
