@@ -1,3 +1,7 @@
+:root {
+  --night: #111827;
+  --surface: #1e293b;
+}
 body {
   background: #f8f9fa;
 }
@@ -18,9 +22,36 @@ body {
 }
 
 @media (prefers-color-scheme: dark) {
-  body { background: #111827; color: #f8fafc; }
-  main .bg-white, .card { background-color: #1e293b !important; color: #f8fafc; }
-  main .text-muted { color: #cbd5e1 !important; }
-  .btn-outline-primary { --bs-btn-color: #93c5fd; }
+  body {
+    background: var(--night);
+    color: #f8fafc;
+  }
+  main .bg-white,
+  .card {
+    background-color: var(--surface) !important;
+    color: #f8fafc;
+  }
+  main .text-muted {
+    color: #cbd5e1 !important;
+  }
+  .btn-outline-primary {
+    --bs-btn-color: #93c5fd;
+  }
 }
-.card:focus-within { outline: 3px solid #0d6efd; }
+.card:focus-within {
+  outline: 3px solid #0d6efd;
+}
+
+.card-body a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+@media (max-width: 480px) {
+  .navbar-brand {
+    white-space: normal;
+  }
+  .card-body {
+    padding: 16px;
+  }
+}
