@@ -21,3 +21,14 @@ Truy cập `127.0.0.1:8000` và nhấn Ctrl+C để dừng máy chủ.
 [index.html](index.html) · [css/style.css](css/style.css)
 
 Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường của các tệp khi chuyển máy.
+
+## Kiểm tra trên trình duyệt
+
+| Thao tác | Kết quả mong đợi |
+| --- | --- |
+| Mở menu trên điện thoại | Ba liên kết hiện khi mở và ẩn khi đóng |
+| Chọn Điểm đến rồi Trang chủ | Trang lần lượt tới lưới ảnh rồi đầu trang |
+
+Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex25/`.
+
+[Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
