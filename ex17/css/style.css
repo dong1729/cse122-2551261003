@@ -1,3 +1,9 @@
+:root {
+  --accent: #c2410c;
+  --error: #dc2626;
+  --success: #16a34a;
+  --error-fill: #fef2f2;
+}
 * {
   box-sizing: border-box;
 }
@@ -41,7 +47,7 @@ main {
   padding: 24px;
 }
 h1 {
-  color: #c2410c;
+  color: var(--accent);
   font-size: 24px;
 }
 label {
@@ -55,11 +61,11 @@ button {
   padding: 10px;
 }
 input.loi {
-  border-color: #dc2626;
-  background: #fef2f2;
+  border-color: var(--error);
+  background: var(--error-fill);
 }
 input.ok {
-  border-color: #16a34a;
+  border-color: var(--success);
   background: #fff;
 }
 .tb {
@@ -67,13 +73,14 @@ input.ok {
   font-size: 14px;
 }
 .tb.ok {
-  color: #16a34a;
+  color: var(--success);
 }
 .tb.loi {
-  color: #dc2626;
+  color: var(--error);
 }
 button {
-  background: #c2410c;
+  background: var(--accent);
+  border-radius: 8px;
   color: white;
   border: none;
 }
@@ -124,10 +131,41 @@ button {
   }
 }
 
-button { min-height: 44px; }
-output { display: block; margin-top: 12px; }
-output:empty { display: none; }
+button {
+  min-height: 44px;
+}
+output {
+  display: block;
+  margin-top: 12px;
+}
+output:empty {
+  display: none;
+}
 @media (prefers-color-scheme: dark) {
-  input:not(.ok):not(.loi) { color-scheme: dark; }
-  input.ok, input.loi { color: #172033; }
+  input:not(.ok):not(.loi) {
+    color-scheme: dark;
+  }
+  input.ok,
+  input.loi {
+    color: #172033;
+  }
+}
+
+input {
+  min-height: 44px;
+  scroll-margin-top: 12px;
+}
+output:not(:empty) {
+  padding: 12px;
+  border-inline-start: 4px solid var(--success);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 360px) {
+  .the-dk {
+    padding: 12px;
+  }
+  .tb {
+    line-height: 1.4;
+    padding-block: 4px;
+  }
 }
