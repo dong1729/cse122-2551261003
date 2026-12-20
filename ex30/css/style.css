@@ -1,5 +1,9 @@
+:root {
+  --sidebar-width: 230px;
+  --focus: #f59e0b;
+}
 .sidebar {
-  width: 230px;
+  width: var(--sidebar-width);
 }
 .progress {
   height: 6px;
@@ -15,7 +19,7 @@
 }
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -50,9 +54,38 @@ header,
   }
 }
 
-#report .card-header { color: #172033; }
-#new { max-width: calc(100vw - 32px); }
+#report .card-header {
+  color: #172033;
+}
+#new {
+  max-width: calc(100vw - 32px);
+}
 
 /* Keep white navigation labels readable when Bootstrap inverts its palette. */
-aside.sidebar.bg-inverse { background-color: #212529 !important; }
-.sidebar .nav-link:focus-visible { outline-offset: -3px; }
+aside.sidebar.bg-inverse {
+  background-color: #212529 !important;
+}
+.sidebar .nav-link:focus-visible {
+  outline-offset: -3px;
+}
+
+.sidebar .nav-link {
+  min-height: 44px;
+}
+main.col {
+  min-width: 0;
+}
+#tasks:empty {
+  display: none;
+}
+#new input {
+  max-width: 100%;
+}
+@media (max-width: 420px) {
+  main.col {
+    padding: 1rem !important;
+  }
+  #new {
+    padding: 16px;
+  }
+}
