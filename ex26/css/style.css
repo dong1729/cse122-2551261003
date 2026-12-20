@@ -1,5 +1,9 @@
+:root {
+  --card-width: 720px;
+  --focus: #f59e0b;
+}
 .club-card {
-  max-width: 720px;
+  max-width: var(--card-width);
 }
 legend {
   font-size: 1rem;
@@ -9,7 +13,7 @@ legend {
 }
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -34,5 +38,22 @@ legend {
   }
   .text-end button {
     margin: 0 !important;
+  }
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 6rem;
+}
+.form-field {
+  min-width: 0;
+}
+#frmClb [aria-invalid="true"] {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}
+@media (max-width: 420px) {
+  .club-card .card-body {
+    padding: 1rem !important;
   }
 }
