@@ -1,13 +1,17 @@
+:root {
+  --slide-height: 360px;
+  --focus: #f59e0b;
+}
 .container {
   max-width: 900px;
 }
 .carousel-item img {
-  height: 360px;
+  height: var(--slide-height);
   object-fit: cover;
 }
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -31,5 +35,22 @@
   }
   .nav-link {
     padding-inline: 8px;
+  }
+}
+
+.carousel-overlay-controls .btn-icon {
+  min-width: 44px;
+  min-height: 44px;
+}
+.tab-pane:focus-visible {
+  outline-offset: 5px;
+}
+@media (max-width: var(--slide-height)) {
+  .nav-pills {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .nav-pills .nav-link {
+    padding-inline: 5px;
   }
 }
