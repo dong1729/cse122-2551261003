@@ -1,5 +1,9 @@
+:root {
+  --image-height: 175px;
+  --focus: #f59e0b;
+}
 .card-img-top {
-  height: 175px;
+  height: var(--image-height);
   object-fit: cover;
 }
 h2 {
@@ -7,7 +11,7 @@ h2 {
 }
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -31,4 +35,19 @@ h2 {
 }
 .accordion-icon {
   width: 1rem;
+}
+
+.dialog-body {
+  overflow-wrap: anywhere;
+}
+.card-body button {
+  min-height: 44px;
+}
+.accordion-header:focus-visible {
+  outline-offset: -3px;
+}
+@media (max-width: 480px) {
+  #md {
+    max-width: 94vw;
+  }
 }
