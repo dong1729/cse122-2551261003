@@ -55,7 +55,7 @@
             <button
               type="button"
               class="btn-solid theme-primary btn-sm"
-              popovertarget="new"
+              aria-controls="new" popovertarget="new"
             >
               + Thêm bài tập
             </button>
@@ -146,8 +146,8 @@
               </div>
             </div>
           </div>
-          <section id="report" class="card shadow-sm border-0">
-            <div class="card-header bg-white fw-bold">Tiến độ theo chương</div>
+          <section aria-labelledby="progress-title" id="report" class="card shadow-sm border-0">
+            <div id="progress-title" class="card-header bg-white fw-bold">Tiến độ theo chương</div>
             <ul class="list-group list-group-flush">
               <li
                 class="list-group-item d-flex justify-content-between align-items-center"
@@ -179,8 +179,8 @@
               </li>
             </ul>
           </section>
-          <ul id="tasks" aria-live="polite"></ul>
-          <form popover id="new">
+          <ul aria-label="Bài tập vừa thêm" id="tasks" aria-live="polite"></ul>
+          <form popover id="new" aria-label="Thêm bài tập">
             <label for="title">Tên bài tập</label
             ><input
               id="title" autofocus
