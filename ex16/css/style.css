@@ -1,3 +1,9 @@
+:root {
+  --primary: #6d28d9;
+  --divider: #ede9fe;
+  --danger: #b91c1c;
+  --done: #9ca3af;
+}
 * {
   box-sizing: border-box;
 }
@@ -39,7 +45,7 @@ main {
 }
 header,
 button {
-  background: #6d28d9;
+  background: var(--primary);
   color: white;
 }
 header,
@@ -59,7 +65,7 @@ label {
 }
 input,
 button {
-  border: 1px solid #ede9fe;
+  border: 1px solid var(--divider);
   padding: 9px 16px;
   border-radius: 6px;
 }
@@ -74,7 +80,7 @@ ul {
   margin: 0;
 }
 li {
-  border-bottom: 1px dashed #ede9fe;
+  border-bottom: 1px dashed var(--divider);
 }
 label {
   cursor: pointer;
@@ -82,18 +88,18 @@ label {
   padding: 16px 0;
 }
 .o-kiem {
-  accent-color: #6d28d9;
+  accent-color: var(--primary);
   width: 20px;
   height: 20px;
   flex: none;
 }
 .done .ten-viec {
-  color: #9ca3af;
+  color: var(--done);
   text-decoration: line-through;
 }
 .nut-xoa {
   background: #fde2e2;
-  color: #b91c1c;
+  color: var(--danger);
   padding: 5px 12px;
 }
 
@@ -138,10 +144,60 @@ label {
   }
 }
 
-form input, form button, .nut-xoa { min-height: 44px; }
-li { cursor: pointer; }
-li:focus-within { outline: 2px solid #a78bfa; }
+form input,
+form button,
+.nut-xoa {
+  min-height: 44px;
+}
+li {
+  cursor: pointer;
+}
+li:focus-within {
+  outline: 2px solid #a78bfa;
+}
 @media (prefers-color-scheme: dark) {
-  form input { color-scheme: dark; }
-  li { border-color: #64748b; }
+  form input {
+    color-scheme: dark;
+  }
+  li {
+    border-color: #64748b;
+  }
+}
+
+#task-error:empty {
+  display: none;
+}
+#task-error,
+#empty {
+  margin: 0 24px 12px;
+}
+#task-error {
+  color: var(--danger);
+}
+#task-input[aria-invalid="true"] {
+  border-color: currentColor;
+  outline-color: var(--danger);
+}
+.ten-viec {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.nut-xoa {
+  flex: none;
+}
+@media (max-width: 360px) {
+  .thanh-nhap {
+    flex-wrap: wrap;
+  }
+  .thanh-nhap input {
+    flex-basis: 100%;
+  }
+  .thanh-nhap button {
+    width: 100%;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  #task-error {
+    color: #fecaca;
+  }
 }
