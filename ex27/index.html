@@ -30,9 +30,9 @@
               <button
                 type="button"
                 class="btn-solid theme-danger mt-auto w-100"
-                data-bs-toggle="dialog"
+                aria-haspopup="dialog" aria-controls="md" data-bs-toggle="dialog"
                 data-bs-target="#md"
-                data-title="Hang Sơn Đoòng"
+                aria-label="Chi tiết Hang Sơn Đoòng" data-title="Hang Sơn Đoòng"
                 data-info="Ngày 1 · Khám phá hang động · 5.500.000đ (minh họa)"
               >
                 Chi tiết
@@ -56,9 +56,9 @@
               <button
                 type="button"
                 class="btn-solid theme-danger mt-auto w-100"
-                data-bs-toggle="dialog"
+                aria-haspopup="dialog" aria-controls="md" data-bs-toggle="dialog"
                 data-bs-target="#md"
-                data-title="Đồng bằng sông Cửu Long"
+                aria-label="Chi tiết Đồng bằng sông Cửu Long" data-title="Đồng bằng sông Cửu Long"
                 data-info="Ngày 2 · Tham quan chợ nổi · 2.500.000đ (minh họa)"
               >
                 Chi tiết
@@ -82,9 +82,9 @@
               <button
                 type="button"
                 class="btn-solid theme-danger mt-auto w-100"
-                data-bs-toggle="dialog"
+                aria-haspopup="dialog" aria-controls="md" data-bs-toggle="dialog"
                 data-bs-target="#md"
-                data-title="Động Phong Nha"
+                aria-label="Chi tiết Động Phong Nha" data-title="Động Phong Nha"
                 data-info="Ngày 3 · Đi thuyền trên sông Son · 3.000.000đ (minh họa)"
               >
                 Chi tiết
@@ -123,7 +123,7 @@
           </div>
         </details>
       </div>
-      <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+      <dialog class="dialog" id="md" aria-labelledby="mdTitle" aria-describedby="mdBody">
         <div class="dialog-header">
           <h5 class="dialog-title" id="mdTitle"></h5>
           <button
