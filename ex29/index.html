@@ -17,7 +17,7 @@
           <header
             class="d-flex justify-content-between align-items-center mb-5"
           >
-            <h4 class="fw-bold mb-0">Bảng kết quả học tập</h4>
+            <h4 id="grades-title" class="fw-bold mb-0">Bảng kết quả học tập</h4>
             <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
           </header>
           <div
@@ -27,7 +27,7 @@
             aria-label="Điểm sinh viên"
           >
             <table
-              id="results"
+              id="results" aria-labelledby="grades-title"
               class="table table-striped table-hover align-middle"
             >
               <caption class="visually-hidden">Điểm trung bình và trạng thái của năm sinh viên học kỳ 2 năm 2026</caption>
@@ -85,7 +85,7 @@
               </tbody>
             </table>
           </div>
-          <nav aria-label="Trang kết quả">
+          <p id="sample-note" class="visually-hidden">Phân trang minh hoạ thay đổi trang đang chọn trên cùng năm dòng dữ liệu mẫu.</p><nav aria-label="Trang kết quả" aria-describedby="sample-note">
             <ul class="pagination justify-content-center mb-0">
               <li class="page-item disabled">
                 <a href="#results" class="page-link">Trước</a>
