@@ -1,3 +1,6 @@
+:root {
+  --indigo: #4f46e5;
+}
 * {
   box-sizing: border-box;
 }
@@ -50,7 +53,7 @@ section {
   box-shadow: 0 8px 20px #0001;
 }
 .plan.hot {
-  border: 2px solid #4f46e5;
+  border: 2px solid var(--indigo);
   transform: translateY(-10px);
   box-shadow: 0 12px 28px rgba(79, 70, 229, 0.22);
 }
@@ -76,7 +79,7 @@ button {
   font-weight: bold;
 }
 .hot button {
-  background: #4f46e5;
+  background: var(--indigo);
   color: white;
 }
 
@@ -104,8 +107,11 @@ button {
     background: #111827;
     color: #e5e7eb;
   }
-  .plan span { color: #c7d2fe; }
-  .plan, [popover] {
+  .plan span {
+    color: #c7d2fe;
+  }
+  .plan,
+  [popover] {
     background: #1e293b;
     color: #f8fafc;
   }
@@ -120,7 +126,19 @@ button {
 }
 [popover] {
   max-width: 90%;
-  border: 1px solid #4f46e5;
+  border: 1px solid var(--indigo);
   border-radius: 12px;
   padding: 24px;
+}
+
+.plan:focus-within {
+  outline: 3px solid #818cf8;
+  outline-offset: 3px;
+}
+.plan button {
+  min-height: 44px;
+}
+[popover] {
+  overflow-wrap: anywhere;
+  max-height: 85vh;
 }
