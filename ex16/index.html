@@ -8,20 +8,25 @@
   </head>
   <body class="page">
     <main>
-      <article class="ung-dung panel">
+      <article aria-labelledby="task-title" class="ung-dung panel">
         <header>
-          <h1>Danh sách việc cần làm</h1>
+          <h1 id="task-title">Danh sách việc cần làm</h1>
           Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.
         </header>
-        <form class="thanh-nhap">
+        <form class="thanh-nhap" novalidate>
           <input
+            type="text"
+            id="task-input"
             aria-label="Tên việc"
+            aria-describedby="task-error"
             required
             maxlength="150"
             placeholder="Hoàn thành bài tập Lập trình Web"
           /><button type="submit">Thêm</button>
         </form>
-        <ul></ul>
+        <p id="task-error" role="alert"></p>
+        <ul aria-label="Danh sách công việc"></ul>
+        <p id="empty" hidden>Chưa có việc nào. Nhập tên việc để bắt đầu.</p>
         <footer class="chan-trang" aria-live="polite"></footer>
       </article>
     </main>
