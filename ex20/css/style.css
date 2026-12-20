@@ -1,3 +1,7 @@
+:root {
+  --active: #0d6efd;
+  --canvas: #1c2226;
+}
 * {
   box-sizing: border-box;
 }
@@ -35,7 +39,7 @@ body {
   width: min(510px, 100%);
   margin: auto;
   text-align: center;
-  background: #1c2226;
+  background: var(--canvas);
   border-radius: 12px;
   padding: 24px;
 }
@@ -67,7 +71,7 @@ button {
   border-radius: 7px;
 }
 button[aria-pressed="true"] {
-  background: #0d6efd;
+  background: var(--active);
 }
 [data-effect="Gray"] {
   filter: grayscale(1);
@@ -138,5 +142,20 @@ button[aria-pressed="true"] {
   }
 }
 
-img { height: auto; }
-:root { color-scheme: dark; }
+img {
+  height: auto;
+}
+:root {
+  color-scheme: dark;
+}
+
+.khung-anh img {
+  width: auto;
+  object-fit: contain;
+}
+.thanh-nut button {
+  min-height: 44px;
+}
+.thanh-nut [aria-pressed="true"] {
+  box-shadow: inset 0 -3px white;
+}
