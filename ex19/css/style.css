@@ -1,3 +1,7 @@
+:root {
+  --gold: #c9a227;
+  --border: #e07b00;
+}
 * {
   box-sizing: border-box;
 }
@@ -46,13 +50,13 @@ img {
 }
 h1 {
   font-size: 28px;
-  color: #c9a227;
+  color: var(--gold);
   text-shadow:
     0 1px #765908,
     2px 3px 5px #0003;
 }
 .story {
-  border: 2px dashed #e07b00;
+  border: 2px dashed var(--border);
   border-radius: 8px;
   padding: 20px;
   text-align: justify;
@@ -104,4 +108,19 @@ strong {
   }
 }
 
-img { height: auto; }
+img {
+  height: auto;
+}
+
+main {
+  align-items: start;
+}
+.story p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 480px) {
+  .story {
+    text-align: left;
+    padding: 14px;
+  }
+}
