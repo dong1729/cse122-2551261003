@@ -125,3 +125,17 @@ h2 {
     font-size: 18px;
   }
 }
+
+body {
+  color-scheme: light;
+}
+body.toi {
+  color-scheme: dark;
+}
+.cong-gat:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 5px;
+}
+article {
+  overflow-wrap: anywhere;
+}
