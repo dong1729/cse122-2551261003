@@ -8,12 +8,13 @@
   </head>
   <body class="page">
     <main>
-      <form class="the-dk panel" novalidate>
-        <h1>Đăng ký tài khoản</h1>
-        <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      <form aria-labelledby="signup-title" class="the-dk panel" novalidate>
+        <h1 id="signup-title">Đăng ký tài khoản</h1>
+        <p>Nhập đủ bốn trường. Dữ liệu chỉ được kiểm tra trên máy.</p>
         <label for="name">Họ và tên</label
         ><input
-          id="name" minlength="2"
+          id="name"
+          minlength="2"
           type="text"
           autocomplete="name"
           aria-describedby="name-help"
@@ -23,6 +24,8 @@
         <label for="email">Email</label
         ><input
           id="email"
+          autocapitalize="none"
+          spellcheck="false"
           type="email"
           autocomplete="email"
           aria-describedby="email-help"
@@ -31,7 +34,8 @@
         <div class="tb" id="email-help" aria-live="polite"></div>
         <label for="password">Mật khẩu</label
         ><input
-          id="password" minlength="6"
+          id="password"
+          minlength="6"
           type="password"
           autocomplete="new-password"
           aria-describedby="password-help"
@@ -47,7 +51,8 @@
           required
         />
         <div class="tb" id="confirm-help" aria-live="polite"></div>
-        <button type="submit">Đăng ký</button><output aria-live="polite"></output>
+        <button type="submit">Đăng ký</button
+        ><output aria-live="polite"></output>
       </form>
     </main>
     <script defer src="js/script.js"></script>
