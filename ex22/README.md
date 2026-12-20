@@ -7,3 +7,14 @@
 Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem bố cục điện thoại.
 
 Giao diện ban đầu theo hệ điều hành. Dùng Tab tới công tắc rồi nhấn Space để đổi màu hai lần.
+
+## Kiểm tra trên trình duyệt
+
+| Thao tác | Kết quả mong đợi |
+| --- | --- |
+| Đổi màu hệ thống trước khi bấm | Trang theo cấu hình máy |
+| Chọn thủ công rồi đổi màu hệ thống | Lựa chọn thủ công giữ đến khi tải lại |
+
+Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex22/`.
+
+[Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
