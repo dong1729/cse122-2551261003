@@ -9,3 +9,14 @@ Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem b�
 Khung chữ nằm bên phải ảnh rộng 300 px. Trên điện thoại, ảnh nằm trên tiêu đề.
 
 Ảnh [Vietnam, Mui Ne sand dunes](https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_sand_dunes.jpg) của Vyacheslav Argenberg · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Kiểm tra trên trình duyệt
+
+| Thao tác | Kết quả mong đợi |
+| --- | --- |
+| Mở ở 1080 px | Ảnh rộng 300 px và không bị kéo theo chiều cao bài |
+| Mở ở 390 px | Văn bản căn trái trong khung nét đứt |
+
+Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex19/`.
+
+[Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
