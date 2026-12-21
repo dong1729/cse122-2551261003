@@ -1,26 +1,26 @@
 # Bài 25 · Du lịch với Navbar và Grid
 
-**CSE122 · Nguyễn Hoà Đông · 2551261003**
+HTML, CSS và Bootstrap 5.3.3
 
-Trang dùng Bootstrap 5.3 qua CDN nên cần mạng. Menu thu gọn ở màn hình nhỏ. Ba thẻ điểm đến xếp dọc dưới 768 px.
+![Giao diện bài 25 trên máy tính](images/preview.jpg)
 
-![Giao diện Du lịch với Navbar và Grid trên Cốc Cốc](images/preview.jpg)
+## Cài đặt
 
-## Chạy trên máy
+Cần kết nối Internet để tải Bootstrap 5.3.3 qua jsDelivr. Từ thư mục gốc của kho, chạy lệnh sau với npm và Python 3.
 
-Mở trực tiếp `index.html` hoặc chạy từ thư mục bài bằng Python 3.
+    npm run serve
 
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
+Mở [bài 25 trên máy](http://127.0.0.1:8000/ex25/) bằng Cốc Cốc. Nhấn Ctrl+C trong Terminal để dừng máy chủ.
 
-Truy cập `127.0.0.1:8000` và nhấn Ctrl+C để dừng máy chủ.
+## Sử dụng
 
-## Mã nguồn
+Mở menu và chọn Điểm đến để xem ba thẻ du lịch. Mỗi nút Xem thêm dẫn đến bài viết tương ứng.
 
-[index.html](index.html) · [css/style.css](css/style.css)
+Trang sử dụng Bootstrap 5.3.3. Dùng bàn phím để đi đến vùng Điểm đến và chân trang qua thanh điều hướng.
 
-Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường của các tệp khi chuyển máy.
+## Cấu trúc
+
+[index.html](index.html) · [css/style.css](css/style.css) · [images](images)
 
 ## Kiểm tra trên trình duyệt
 
@@ -28,10 +28,6 @@ Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường củ
 | --- | --- |
 | Mở menu trên điện thoại | Ba liên kết hiện khi mở và ẩn khi đóng |
 | Chọn Điểm đến rồi Trang chủ | Trang lần lượt tới lưới ảnh rồi đầu trang |
-
-Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex25/`.
-
-[Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
 
 ## Xem trên điện thoại
 
@@ -43,3 +39,7 @@ Dùng Tab để chuyển thẳng đến nội dung chính. Kiểm tra ảnh đ�
 <img src="images/mobile-dark.jpg" width="295" alt="Bài 25 ở chiều rộng 390 px" />
 
 </details>
+
+## Tác giả
+
+[Nguyễn Hoà Đông](https://github.com/dong1729) · 2551261003 · CSE122
