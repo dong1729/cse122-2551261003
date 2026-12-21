@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body id="home">
+    <a class="visually-hidden-focusable p-2" href="#content">Đến nội dung chính</a>
     <nav aria-label="Điều hướng du lịch" class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container">
           <a class="navbar-brand fw-bold" href="#home">CSE.TLU Travel</a>
@@ -42,7 +43,7 @@
           </div>
         </div>
       </nav>
-      <main class="container py-4">
+      <main id="content" tabindex="-1" class="container py-4">
         <div class="p-4 mb-4 bg-white rounded-3 shadow-sm">
           <h1 class="display-6 fw-bold">Khám phá Việt Nam</h1>
           <p class="text-muted mb-0">Giao diện sử dụng Bootstrap Navbar và Grid 12 cột
@@ -51,9 +52,9 @@
         <div class="row g-4" id="diem-den">
           <div class="col-md-4">
             <article aria-labelledby="card-title-1" class="card h-100 shadow-sm">
-              <img fetchpriority="high" width="996" height="666" class="card-img-top" src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" />
+              <img fetchpriority="high" width="1280" height="421" class="card-img-top" src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" />
               <div class="card-body">
-                <h5 id="card-title-1" class="card-title">Vịnh Hạ Long</h5>
+                <h5 aria-level="2" id="card-title-1" class="card-title">Vịnh Hạ Long</h5>
                 <p class="card-text text-muted">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
                 <a aria-label="Xem thêm về Vịnh Hạ Long" href="https://vi.wikipedia.org/wiki/V%E1%BB%8Bnh_H%E1%BA%A1_Long" class="btn btn-outline-primary btn-sm">Xem thêm</a>
               </div>
@@ -63,7 +64,7 @@
             <article aria-labelledby="card-title-2" class="card h-100 shadow-sm">
               <img width="1150" height="768" class="card-img-top" src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc" />
               <div class="card-body">
-                <h5 id="card-title-2" class="card-title">Thác Bản Giốc</h5>
+                <h5 aria-level="2" id="card-title-2" class="card-title">Thác Bản Giốc</h5>
                 <p class="card-text text-muted">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
                 <a aria-label="Xem thêm về Thác Bản Giốc" href="https://vi.wikipedia.org/wiki/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c" class="btn btn-outline-primary btn-sm">Xem thêm</a>
               </div>
@@ -73,7 +74,7 @@
             <article aria-labelledby="card-title-3" class="card h-100 shadow-sm">
               <img width="2560" height="1917" class="card-img-top" src="images/4-fansipan.jpg" alt="Đỉnh Fansipan" />
               <div class="card-body">
-                <h5 id="card-title-3" class="card-title">Đỉnh Fansipan</h5>
+                <h5 aria-level="2" id="card-title-3" class="card-title">Đỉnh Fansipan</h5>
                 <p class="card-text text-muted">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
                 <a aria-label="Xem thêm về Fansipan" href="https://vi.wikipedia.org/wiki/Phan_Xi_P%C4%83ng" class="btn btn-outline-primary btn-sm">Xem thêm</a>
               </div>
