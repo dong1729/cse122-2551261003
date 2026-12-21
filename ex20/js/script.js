@@ -9,12 +9,8 @@ function selectEffect(button) {
   });
 }
 
-buttons.forEach((button) => {
-  button.addEventListener("click", () => selectEffect(button));
-});
-
-// Duyệt hiệu ứng trong nhóm bằng bàn phím.
 buttons.forEach((button, index) => {
+  button.addEventListener("click", () => selectEffect(button));
   button.addEventListener("keydown", (event) => {
     const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
     if (!step || event.altKey || event.ctrlKey || event.metaKey) return;
