@@ -10,6 +10,10 @@ Chỉ chữ M đầu bài được phóng to. Danh sách bảy món chuyển v�
 
 Ảnh [Sesbania sesban flowers](https://commons.wikimedia.org/wiki/File:Sesbania_sesban_flowers.jpg) của Dinesh Valke · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 
+## Đối chiếu với đề
+
+Khung bài viết dùng Grid 2fr 1fr, khoảng cách 24 px. Từ 680 px trở xuống, bài viết và danh sách đặc sản đều chuyển sang một cột. Chỉ đoạn đầu có chữ cái lớn.
+
 ## Kiểm tra trên trình duyệt
 
 | Thao tác | Kết quả mong đợi |
