@@ -90,3 +90,10 @@ tbody tr:nth-child(even) {
   white-space: nowrap;
   border: 0;
 }
+
+.bang-cuon:focus-visible { outline: 3px solid var(--food-orange); outline-offset: 3px; }
+@media (max-width: 380px) {
+  body { padding: 8px; }
+  th:first-child, td:first-child { width: 3rem; }
+  th, td { overflow-wrap: anywhere; }
+}
