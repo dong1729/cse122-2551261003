@@ -1,4 +1,5 @@
-const links = [...document.querySelectorAll(".page-link")];
+const links = [...document.querySelectorAll(".pagination .page-link")];
+const status = document.querySelector("#page-status");
 const last = links.length - 2;
 let page = 1;
 function update() {
@@ -23,7 +24,6 @@ links.forEach((link, i) =>
     );
     update();
     if (link.tabIndex < 0) links[page].focus();
-    const status = document.querySelector("#page-status");
     if (status) status.textContent = "Trang " + page + " trên " + last;
   }),
 );

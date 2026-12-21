@@ -13,7 +13,7 @@ nav {
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
-  h1 {
+  h4 {
     font-size: 1.35rem;
   }
   main {
