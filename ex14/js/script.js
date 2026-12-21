@@ -1,10 +1,10 @@
-function createCard({ name, image, description }, index) {
+function createCard({ name, image, width, height, description }, index) {
   const card = document.createElement("article");
   card.tabIndex = 0;
   card.className = "the";
   const photo = document.createElement("img");
-  photo.width = 320;
-  photo.height = 150;
+  photo.width = width;
+  photo.height = height;
   photo.decoding = "async";
   if (index >= 3 && window.matchMedia("(max-width: 540px)").matches) {
     photo.loading = "lazy";
@@ -22,7 +22,11 @@ function createCard({ name, image, description }, index) {
 }
 
 function renderGallery(gallery, items) {
-  if (!gallery || !Array.isArray(items)) return;
+  if (!gallery) return;
+  if (!Array.isArray(items) || !items.length) {
+    gallery.textContent = "Chưa có dữ liệu kỳ quan.";
+    return;
+  }
   gallery.replaceChildren(...items.map(createCard));
 }
 
