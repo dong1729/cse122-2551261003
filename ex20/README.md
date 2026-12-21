@@ -8,6 +8,10 @@ Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem b�
 
 Chọn lần lượt 13 nút, từ Gray đến Alpha. Mỗi lần chỉ có một hiệu ứng được áp dụng. Wave dùng bộ lọc SVG nội trang.
 
+## Đối chiếu với đề
+
+Kiểm tra trạng thái ban đầu bằng cách tải lại trang. Gray là nút duy nhất được chọn. Ảnh hoa hồng dùng đúng định dạng PNG. Mã trong js/script.js đồng bộ trạng thái aria-pressed với hiệu ứng trên ảnh.
+
 ## Kiểm tra trên trình duyệt
 
 | Thao tác | Kết quả mong đợi |
