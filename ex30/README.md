@@ -18,3 +18,14 @@ Bốn thanh tiến độ thể hiện 80%, 75%, 25% và 78%. Thử thêm một t
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex30/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Chọn Bài tập trước khi thêm để kiểm tra thông báo trống. Thêm một tên dài rồi kiểm tra tiêu điểm ở danh sách mới và tên tự xuống dòng.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 30 ở chiều rộng 390 px" />
+
+</details>
