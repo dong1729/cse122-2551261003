@@ -10,13 +10,6 @@ body {
   color: var(--chu);
   color-scheme: light;
 }
-img {
-  max-width: 100%;
-}
-button,
-input {
-  font: inherit;
-}
 button {
   cursor: pointer;
 }
@@ -27,7 +20,7 @@ p {
 }
 main {
   width: min(960px, 94%);
-  margin: 3rem auto;
+  margin: 2rem auto;
 }
 :root {
   --nen: #ffffff;
@@ -97,7 +90,10 @@ article {
 h2 {
   color: var(--nhan);
   font-size: 18px;
+  margin-bottom: 8px;
 }
+article p { margin: 0; }
+footer { font-size: 0.9rem; }
 
 :focus-visible {
   outline: 3px solid #f59e0b;

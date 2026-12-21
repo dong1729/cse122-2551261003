@@ -1,12 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Thử chuyển giao diện sáng và tối bằng biến CSS và công tắc JavaScript." />
     <title>Chế độ Tối / Sáng · Bài 22</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body class="page">
+  <body>
     <main>
       <header class="thanh-dau">
         <h1>Chế độ Tối / Sáng</h1>
@@ -20,18 +21,17 @@
       </header>
       <article aria-labelledby="topic-0">
         <h2 id="topic-0">Biến CSS (CSS Variables)</h2>
-        Toàn bộ màu sắc được khai báo tập trung trong :root và ghi đè bằng class
-        .toi.
+        <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
       </article>
       <article aria-labelledby="topic-1">
         <h2 id="topic-1">Chuyển đổi bằng JavaScript</h2>
-        Nút gạt thay đổi lớp giao diện trên phần thân trang.
+        <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
       </article>
       <article aria-labelledby="topic-2">
         <h2 id="topic-2">Chuyển màu mượt</h2>
-        Hiệu ứng transition làm mượt màu nền và chữ khi chuyển giao diện.
+        <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
       </article>
-      <footer>Đây là giao diện có chế độ Tối (Dark Mode).</footer>
+      <footer id="theme-status" role="status">Đây là giao diện ở chế độ SÁNG (đang tắt).</footer>
     </main>
     <script defer src="js/script.js"></script>
   </body>
