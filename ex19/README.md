@@ -20,3 +20,14 @@ Khung chữ nằm bên phải ảnh rộng 300 px. Trên điện thoại, ảnh 
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex19/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Bật chế độ tương phản cao để kiểm tra chữ tiêu đề không phụ thuộc vào bóng đổ. Ở 390 px, đoạn văn căn trái bên dưới ảnh.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 19 ở chiều rộng 390 px" />
+
+</details>
