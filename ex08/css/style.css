@@ -154,3 +154,10 @@ a:focus-visible {
   .nav-title, h3, body > header, a { color: #a8d5ff; }
   a:focus-visible { outline-color: currentColor; }
 }
+
+.skip-link { position: absolute; top: 0; left: 1rem; transform: translateY(-150%); }
+.skip-link:focus { transform: none; background: var(--surface); padding: 12px; }
+section:target { scroll-margin-block-start: 12px; }
+@media (pointer: coarse) {
+  nav a, .back-to-top { display: block; min-height: 44px; padding-block: 12px; }
+}
