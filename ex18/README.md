@@ -20,3 +20,14 @@ Chỉ chữ M đầu bài được phóng to. Danh sách bảy món chuyển v�
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex18/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Ở 390 px, ảnh nằm dưới phần văn bản và danh sách đặc sản chuyển thành một cột. Mở bản in để kiểm tra khối đặc sản không bị tách giữa hai trang.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 18 ở chiều rộng 390 px" />
+
+</details>
