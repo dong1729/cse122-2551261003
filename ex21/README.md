@@ -6,7 +6,11 @@
 
 Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem bố cục điện thoại.
 
-Mở từ kho đầy đủ vì các mục điều hướng liên kết tới bài khác. Khi thu nhỏ, banner, menu, nội dung và quảng cáo xếp dọc.
+Có thể mở riêng thư mục ex21. Khi thu nhỏ, banner, menu, nội dung và quảng cáo xếp dọc.
+
+## Đối chiếu với đề
+
+Chọn từng mục trong menu để chuyển nội dung tại chỗ bằng CSS :target. Chọn Ngôn ngữ HTML để trở về phần đầu. Hai ảnh bên phải mở trực tiếp từ thư mục images.
 
 ## Kiểm tra trên trình duyệt
 
