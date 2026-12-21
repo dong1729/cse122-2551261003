@@ -1,4 +1,11 @@
 :root {
+  --page: #fff7ed;
+  --ink: #172033;
+  --field: #fff;
+  --surface: #fff;
+  --heading: var(--accent);
+  --valid-text: var(--success);
+  --invalid-text: var(--error);
   --accent: #c2410c;
   --error: #dc2626;
   --success: #16a34a;
@@ -12,8 +19,8 @@ body {
   font:
     16px/1.55 system-ui,
     sans-serif;
-  color: #172033;
-  background: #f6f8fc;
+  color: var(--ink);
+  background: var(--page);
 }
 img {
   max-width: 100%;
@@ -22,32 +29,26 @@ button,
 input {
   font: inherit;
 }
-button {
-  cursor: pointer;
-}
 h1,
 h2,
 p {
   margin: 0 0 0.7em;
 }
 main {
-  width: min(960px, 94%);
+  width: min(560px, 94%);
   margin: 3rem auto;
 }
-body {
-  background: #fff7ed;
-}
-main {
-  max-width: 560px;
-}
 .the-dk {
-  background: white;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  background: var(--surface);
   border: 1px solid #fed7aa;
   border-radius: 12px;
   padding: 24px;
 }
 h1 {
-  color: var(--accent);
+  color: var(--heading);
   font-size: 24px;
 }
 label {
@@ -66,19 +67,21 @@ input.loi {
 }
 input.ok {
   border-color: var(--success);
-  background: #fff;
+  background: var(--field);
 }
 .tb {
   min-height: 1.8em;
   font-size: 14px;
 }
 .tb.ok {
-  color: var(--success);
+  color: var(--valid-text);
 }
 .tb.loi {
-  color: var(--error);
+  color: var(--invalid-text);
 }
 button {
+  cursor: pointer;
+  min-height: 44px;
   background: var(--accent);
   border-radius: 8px;
   color: white;
@@ -97,43 +100,12 @@ button {
     margin-block: 1rem;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::after {
-    transition: none !important;
-    animation: none !important;
-  }
-}
-@media (prefers-color-scheme: dark) {
-  body.page {
-    background: #111827;
-    color: #e5e7eb;
-  }
-  .panel {
-    background: #1e293b;
-    color: #f8fafc;
-  }
-}
 @media (max-width: 450px) {
   .the-dk {
     padding: 14px;
   }
 }
-@media (prefers-color-scheme: dark) {
-  h1 {
-    color: #fdba74;
-  }
-  .tb.ok {
-    color: #86efac;
-  }
-  .tb.loi {
-    color: #fca5a5;
-  }
-}
 
-button {
-  min-height: 44px;
-}
 output {
   display: block;
   margin-top: 12px;
@@ -141,18 +113,11 @@ output {
 output:empty {
   display: none;
 }
-@media (prefers-color-scheme: dark) {
-  input:not(.ok):not(.loi) {
-    color-scheme: dark;
-  }
-  input.ok,
-  input.loi {
-    color: #172033;
-  }
-}
 
 input {
   min-height: 44px;
+  background: var(--field);
+  color: inherit;
   scroll-margin-top: 12px;
 }
 output:not(:empty) {
@@ -167,5 +132,20 @@ output:not(:empty) {
   .tb {
     line-height: 1.4;
     padding-block: 4px;
+  }
+}
+
+button:hover { filter: brightness(0.9); }
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #111827;
+    --surface: #1e293b;
+    --field: #0f172a;
+    --error-fill: #401c27;
+    --ink: #f8fafc;
+    --heading: #fdba74;
+    --valid-text: #86efac;
+    --invalid-text: #fca5a5;
   }
 }

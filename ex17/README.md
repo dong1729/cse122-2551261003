@@ -25,3 +25,7 @@ Dùng Tab để nhập lần lượt họ tên, email, mật khẩu và xác nh�
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex17/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Kiểm tra phản hồi
+
+Nhập sáu dấu cách vào mật khẩu rồi thay bằng sáu ký tự. Phân biệt lỗi toàn khoảng trắng với lỗi quá ngắn. Đổi giao diện hệ thống sang tối và kiểm tra cả ô đúng, sai và chưa nhập. Các lớp the-dk, tb, loi và ok giữ theo bảng selector trong đề.

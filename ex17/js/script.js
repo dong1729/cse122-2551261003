@@ -24,21 +24,21 @@ function initRegistration() {
         : "Họ và tên cần ít nhất 2 ký tự",
     email: (v) => (validEmail(v) ? "" : "Email không đúng định dạng"),
     password: (v) =>
-      v.trim() && [...v].length >= 6 ? "" : "Mật khẩu cần ít nhất 6 ký tự",
+      [...v].length >= 6 ? "" : "Mật khẩu cần ít nhất 6 ký tự",
     confirm: (v) =>
       v === password.value ? "" : "Mật khẩu xác nhận không khớp",
   };
   function validate(field) {
     const message = field.value.trim()
       ? rules[field.id](field.value)
-      : "Không được để trống";
+      : field.value ? "Không được chỉ nhập khoảng trắng" : "Không được để trống";
     const invalid = Boolean(message),
       hint = field.nextElementSibling;
     field.classList.toggle("loi", invalid);
     field.classList.toggle("ok", !invalid);
     field.setAttribute("aria-invalid", String(invalid));
     hint.className = invalid ? "tb loi" : "tb ok";
-    hint.textContent = invalid ? "✗ " + message : "✓ Hợp lệ";
+    hint.textContent = invalid ? `✗ ${message}` : "✓ Hợp lệ";
     return !invalid;
   }
   fields.forEach((field) =>
