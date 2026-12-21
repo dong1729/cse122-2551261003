@@ -1,4 +1,5 @@
 :root {
+  --muted: #52637a;
   --focus: #f59e0b;
 }
 * {
@@ -15,18 +16,21 @@ body {
 img {
   max-width: 100%;
 }
-h1,
-h2,
-p {
-  margin: 0 0 0.7em;
+h1 {
+  font-size: 26px;
+  margin: 0;
+}
+main > p {
+  color: var(--muted);
+  margin: 0 0 24px;
 }
 main {
   width: min(960px, 94%);
-  margin: 3rem auto;
+  margin: 2rem auto;
   text-align: center;
 }
 
-main div {
+.gallery {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
@@ -56,6 +60,8 @@ main div {
   color: white;
   text-align: left;
   padding: 40px 14px 10px;
+  pointer-events: none;
+  font-size: 14px;
 }
 
 :focus-visible {
@@ -83,17 +89,18 @@ main div {
 }
 @media (prefers-color-scheme: dark) {
   body {
+    --muted: #cbd5e1;
     background: #111827;
     color: #e5e7eb;
   }
 }
 @media (max-width: 768px) {
-  main div {
+  .gallery {
     grid-template-columns: 1fr 1fr;
   }
 }
 @media (max-width: 520px) {
-  main div {
+  .gallery {
     grid-template-columns: 1fr;
   }
 }
