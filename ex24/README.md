@@ -1,12 +1,26 @@
 # 24 · Bảng giá khoá học
 
-![Giao diện máy tính](images/preview.jpg)
+CSS Grid, Flexbox
 
-**CSS Grid, Flexbox** · Nguyễn Hoà Đông · 2551261003
+![Giao diện bài 24 trên máy tính](images/preview.jpg)
 
-Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem bố cục điện thoại.
+## Cài đặt
+
+Không cần tải thư viện bên ngoài. Từ thư mục gốc của kho, chạy lệnh sau với npm và Python 3.
+
+    npm run serve
+
+Mở [bài 24 trên máy](http://127.0.0.1:8000/ex24/) bằng Cốc Cốc. Nhấn Ctrl+C trong Terminal để dừng máy chủ.
+
+## Sử dụng
 
 Đối chiếu ba nút cùng hàng ở đáy. Tại 768 px trở xuống, các gói xếp dọc. Nút chỉ hiển thị thông tin gói học.
+
+Gói Pro nhô lên 10 px trên màn hình rộng. Từ 768 px trở xuống, ba thẻ xếp dọc và bỏ độ dịch.
+
+## Cấu trúc
+
+[index.html](index.html) · [css/style.css](css/style.css)
 
 ## Kiểm tra trên trình duyệt
 
@@ -14,10 +28,6 @@ Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem b�
 | --- | --- |
 | Bấm Đăng ký ngay, sau đó Esc | Thông tin Pro hiện và đóng, không gửi dữ liệu |
 | Thu xuống 768 px | Gói Pro không còn dịch lên trên |
-
-Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex24/`.
-
-[Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
 
 ## Xem trên điện thoại
 
@@ -29,3 +39,7 @@ Mở lần lượt Starter, Pro và Team. Nút Đóng hoặc phím Esc phải đ
 <img src="images/mobile-dark.jpg" width="295" alt="Bài 24 ở chiều rộng 390 px" />
 
 </details>
+
+## Tác giả
+
+[Nguyễn Hoà Đông](https://github.com/dong1729) · 2551261003 · CSE122
