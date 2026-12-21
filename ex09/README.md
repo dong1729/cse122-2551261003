@@ -39,3 +39,7 @@ Họ tên là `h1`. Tiêu đề `h2` “Thông tin chi tiết” dành cho trìn
 - Khi tăng cỡ chữ gốc lên 200% ở 320 và 641 px, chữ NA vẫn nằm trong vòng tròn và các thẻ kỹ năng tự xuống hàng.
 - Phím `Tab` đi lần lượt qua email, số điện thoại, GitHub, Portfolio, Facebook và LinkedIn. Viền chọn cho biết liên kết đang được chọn.
 - Giao diện tự đổi theo chế độ sáng hoặc tối của thiết bị. Bản in dùng nền trắng và gói gọn trong một trang.
+
+## Liên kết trong CV
+
+Thông tin Nguyễn Văn An và các liên kết mạng xã hội là dữ liệu minh hoạ. Khi dùng CV thật, thay cả nội dung hiển thị lẫn đích mailto, tel và hồ sơ cá nhân. [Mã nguồn bài 09](https://github.com/dong1729/cse122-2551261003/tree/main/ex09) · [Tác giả](https://github.com/dong1729).

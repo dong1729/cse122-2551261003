@@ -6,6 +6,11 @@
   "scripts": {
     "start": "python3 -m http.server 8009 --bind 127.0.0.1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dong1729/cse122-2551261003.git",
+    "directory": "ex09"
+  },
   "author": "Nguyễn Hoà Đông",
   "keywords": [
     "cv",
