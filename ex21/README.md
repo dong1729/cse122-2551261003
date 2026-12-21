@@ -18,3 +18,14 @@ Mở từ kho đầy đủ vì các mục điều hướng liên kết tới bà
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex21/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Dùng Tab mở liên kết bỏ qua menu. Ở 390 px, hai ảnh quảng cáo phải nằm sau bài viết.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 21 ở chiều rộng 390 px" />
+
+</details>
