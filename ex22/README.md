@@ -18,3 +18,14 @@ Giao diện ban đầu theo hệ điều hành. Dùng Tab tới công tắc rồ
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex22/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Thử phím cách khi công tắc có tiêu điểm. Kiểm tra vị trí nút tròn và trạng thái aria-checked thay đổi cùng lúc.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 22 ở chiều rộng 390 px" />
+
+</details>
