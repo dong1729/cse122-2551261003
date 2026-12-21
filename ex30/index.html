@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Theo dõi số sinh viên, bài nộp và tiến độ bốn chương học phần Web." />
     <title>CSE.TLU Admin · Bài 30</title>
     <link
       rel="stylesheet"
@@ -51,7 +52,7 @@
           <header
             class="d-flex justify-content-between align-items-center mb-7"
           >
-            <h3 class="fw-bold mb-0">Bảng điều khiển học phần Web</h3>
+            <h3 aria-level="1" class="fw-bold mb-0">Bảng điều khiển học phần Web</h3>
             <button
               type="button"
               class="btn-solid theme-primary btn-sm"
@@ -65,7 +66,7 @@
               <div class="card shadow-sm border-0 h-100">
                 <div class="card-body">
                   <div class="fg-3 text-sm">Sinh viên</div>
-                  <h3 class="fw-bold fg-primary mb-0">128</h3>
+                  <h3 aria-level="2" class="fw-bold fg-primary mb-0">128</h3>
                   <div
                     class="progress"
                     role="progressbar"
@@ -86,7 +87,7 @@
               <div class="card shadow-sm border-0 h-100">
                 <div class="card-body">
                   <div class="fg-3 text-sm">Đã nộp</div>
-                  <h3 class="fw-bold fg-success mb-0">96</h3>
+                  <h3 aria-level="2" class="fw-bold fg-success mb-0">96</h3>
                   <div
                     class="progress"
                     role="progressbar"
@@ -107,7 +108,7 @@
               <div class="card shadow-sm border-0 h-100">
                 <div class="card-body">
                   <div class="fg-3 text-sm">Chưa nộp</div>
-                  <h3 class="fw-bold fg-warning mb-0">32</h3>
+                  <h3 aria-level="2" class="fw-bold fg-warning mb-0">32</h3>
                   <div
                     class="progress"
                     role="progressbar"
@@ -128,7 +129,7 @@
               <div class="card shadow-sm border-0 h-100">
                 <div class="card-body">
                   <div class="fg-3 text-sm">Điểm TB</div>
-                  <h3 class="fw-bold fg-danger mb-0">7.8</h3>
+                  <h3 aria-level="2" class="fw-bold fg-danger mb-0">7.8</h3>
                   <div
                     class="progress"
                     role="progressbar"
@@ -147,7 +148,7 @@
             </div>
           </div>
           <section aria-labelledby="progress-title" id="report" class="card shadow-sm border-0">
-            <div id="progress-title" class="card-header bg-white fw-bold">Tiến độ theo chương</div>
+            <div role="heading" aria-level="2" id="progress-title" class="card-header bg-white fw-bold">Tiến độ theo chương</div>
             <ul class="list-group list-group-flush">
               <li
                 class="list-group-item d-flex justify-content-between align-items-center"
@@ -183,7 +184,7 @@
           <form popover id="new" aria-label="Thêm bài tập">
             <label for="title">Tên bài tập</label
             ><input
-              id="title" autofocus
+              id="title" maxlength="150" autofocus
               class="form-control"
               required
               maxlength="100"

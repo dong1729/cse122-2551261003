@@ -17,16 +17,20 @@ function addTask(e) {
   tasks.focus();
 }
 form?.addEventListener("submit", addTask);
-const menu = document.querySelectorAll(".nav-link");
-menu.forEach((link) =>
-  link.addEventListener("click", () => {
-    menu.forEach((item) => {
-      const current = item === link;
-      for (const token of ["active", "bg-primary", "rounded"])
-        item.classList.toggle(token, current);
-      item.classList.toggle("fg-opacity-50", !current);
-      if (current) item.setAttribute("aria-current", "page");
-      else item.removeAttribute("aria-current");
-    });
-  }),
-);
+const menu = document.querySelectorAll(".sidebar .nav-link");
+
+function syncMenu() {
+  const hash = location.hash || "#overview";
+  menu.forEach((link) => {
+    const current = link.hash === hash;
+    for (const token of ["active", "bg-primary", "rounded"]) {
+      link.classList.toggle(token, current);
+    }
+    link.classList.toggle("fg-opacity-50", !current);
+    if (current) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
+}
+
+window.addEventListener("hashchange", syncMenu);
+syncMenu();
