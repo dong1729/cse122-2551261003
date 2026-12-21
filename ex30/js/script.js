@@ -2,8 +2,8 @@ const tasks = document.querySelector("#tasks");
 const form = document.querySelector("#new"),
   field = document.querySelector("#title");
 function addTask(e) {
-  if (!tasks || !field) return;
   e.preventDefault();
+  if (!tasks || !field) return;
   if (!field.value.trim()) {
     field.value = "";
     field.reportValidity();
@@ -14,6 +14,7 @@ function addTask(e) {
   tasks.append(task);
   form.reset();
   form.hidePopover();
+  tasks.focus();
 }
 form?.addEventListener("submit", addTask);
 const menu = document.querySelectorAll(".nav-link");
