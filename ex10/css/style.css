@@ -89,3 +89,7 @@ form output:empty { display: none; }
   body { background: #0f172a; }
   .the-form, input, select, textarea { background: #1e293b; }
 }
+
+button:hover { filter: brightness(0.92); }
+form :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+form :user-invalid { border-color: #dc2626; }
