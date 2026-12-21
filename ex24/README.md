@@ -18,3 +18,14 @@ Mở `index.html` bằng Cốc Cốc. Thu cửa sổ xuống 390 px để xem b�
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex24/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Mở lần lượt Starter, Pro và Team. Nút Đóng hoặc phím Esc phải đóng đúng bảng thông tin vừa mở.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 24 ở chiều rộng 390 px" />
+
+</details>
