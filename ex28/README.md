@@ -18,3 +18,14 @@ Dùng hai mũi tên hoặc ba chỉ mục để đổi ảnh. Chọn Giới thi�
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex28/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Thu chiều rộng xuống 360 px. Chuyển qua ba thẻ bằng bàn phím rồi kiểm tra nội dung tương ứng và viền tiêu điểm.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 28 ở chiều rộng 390 px" />
+
+</details>
