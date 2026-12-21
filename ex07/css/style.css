@@ -136,3 +136,12 @@ li + li {
     margin: 0 auto 12px;
   }
 }
+
+@media print {
+  body { background: white; padding: 0; }
+  .than { grid-template-columns: 1fr 1px 1fr; grid-template-areas: "products divider prizes"; }
+  .vach-ngan { border-inline-start: 1px solid var(--divider); }
+  .khung-km header { background: white; color: var(--red); }
+  .than h3 { break-after: avoid; }
+  li { break-inside: avoid; }
+}
