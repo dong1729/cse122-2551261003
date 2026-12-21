@@ -18,3 +18,14 @@ Cuộn ngang bảng trên điện thoại. Phân trang mô phỏng trạng thái
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex29/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Từ trang 2 chọn Sau. Khi đến trang 3, tiêu điểm chuyển về số 3 vì nút Sau bị vô hiệu hoá. Dữ liệu năm dòng là mẫu tĩnh.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 29 ở chiều rộng 390 px" />
+
+</details>
