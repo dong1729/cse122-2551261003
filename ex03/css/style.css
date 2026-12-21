@@ -77,3 +77,14 @@ h1 {
   .bai-viet { max-width: 100%; box-sizing: border-box; padding: 16px; }
   .anh-ha-long { float: none; display: block; width: 100%; margin: 0 0 16px; }
 }
+
+@media (max-width: 420px) {
+  body { padding: 10px; }
+  h1 { font-size: 1.4rem; text-wrap: balance; }
+  .than-bai { text-align: start; }
+}
+@media print {
+  body { background: white; padding: 0; }
+  .bai-viet { max-width: 100%; box-sizing: border-box; box-shadow: none; }
+  .sapo { background: white; color: var(--ha-long-blue); }
+}
