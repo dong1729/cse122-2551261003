@@ -56,3 +56,11 @@ body {
 
 #diem-den, #lien-he { scroll-margin-top: 1rem; }
 .navbar .nav-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+@media (max-width: 991.98px) {
+  .navbar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
