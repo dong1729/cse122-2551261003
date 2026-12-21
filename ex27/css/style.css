@@ -51,3 +51,6 @@ h2 {
     max-width: 94vw;
   }
 }
+
+#md { max-height: 90dvh; overflow-y: auto; }
+.dialog-footer button { min-height: 44px; }
