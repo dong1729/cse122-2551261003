@@ -52,3 +52,9 @@ figcaption { padding: 10px 14px; font-weight: 600; }
 }
 
 figure:hover, figure:focus-visible { outline: 3px solid #38bdf8; outline-offset: 3px; }
+
+@media (prefers-contrast: more) {
+  header p { color: var(--ink); }
+  figure { border: 1px solid currentColor; }
+  figure:focus-visible { outline-color: currentColor; }
+}
