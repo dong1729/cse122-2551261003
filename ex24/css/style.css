@@ -10,7 +10,7 @@ body {
     16px/1.55 system-ui,
     sans-serif;
   color: #172033;
-  background: #f6f8fc;
+  background: #f1f3ff;
 }
 img {
   max-width: 100%;
@@ -21,6 +21,10 @@ input {
 }
 button {
   cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: bold;
 }
 h1,
 h2,
@@ -30,13 +34,9 @@ p {
 main {
   width: min(960px, 94%);
   margin: 3rem auto;
-}
-body {
-  background: #f1f3ff;
-}
-main {
   text-align: center;
 }
+
 section {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -72,12 +72,7 @@ ul {
   padding: 0;
   line-height: 2;
 }
-button {
-  border: 0;
-  border-radius: 8px;
-  padding: 12px;
-  font-weight: bold;
-}
+
 .hot button {
   background: var(--indigo);
   color: white;
@@ -103,7 +98,7 @@ button {
   }
 }
 @media (prefers-color-scheme: dark) {
-  body.page {
+  body {
     background: #111827;
     color: #e5e7eb;
   }
@@ -129,6 +124,8 @@ button {
   border: 1px solid var(--indigo);
   border-radius: 12px;
   padding: 24px;
+  overflow-wrap: anywhere;
+  max-height: 85vh;
 }
 
 .plan:focus-within {
@@ -138,7 +135,6 @@ button {
 .plan button {
   min-height: 44px;
 }
-[popover] {
-  overflow-wrap: anywhere;
-  max-height: 85vh;
-}
+
+[popover] button { display: block; margin: 1rem auto 0; }
+.plan button:hover { filter: brightness(0.92); }
