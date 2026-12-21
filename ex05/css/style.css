@@ -86,3 +86,10 @@ ul {
     margin: 0 auto;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root { --flower-pink: #ffa4cd; }
+  body { background-color: #211820; color: #fff5fa; }
+  .ban-quyen { color: #bfdbfe; }
+  .cot-anh img { background: white; border-radius: 8px; }
+}
