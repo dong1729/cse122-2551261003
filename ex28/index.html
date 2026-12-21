@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Trình chiếu ba điểm đến cùng lịch trình và chi phí chuyến đi." />
     <title>Khám phá điểm đến · Bài 28</title>
     <link
       rel="stylesheet"
@@ -17,8 +18,8 @@
         id="trinh" role="region" aria-label="Ảnh ba điểm đến"
         class="carousel carousel-overlay slide rounded overflow-hidden shadow"
       >
-        <div class="carousel-inner">
-          <div class="carousel-item position-relative active">
+        <div class="carousel-inner" aria-live="polite">
+          <div role="group" aria-label="Ảnh 1 trên 3" class="carousel-item position-relative active">
             <img width="1280" height="421"
               decoding="async"
               class="d-block w-100"
@@ -28,11 +29,11 @@
             <div
               class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3"
             >
-              <h5>Vịnh Hạ Long</h5>
+              <h5 aria-level="2">Vịnh Hạ Long</h5>
               <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
             </div>
           </div>
-          <div class="carousel-item position-relative">
+          <div role="group" aria-label="Ảnh 2 trên 3" class="carousel-item position-relative">
             <img width="960" height="640"
               decoding="async"
               class="d-block w-100"
@@ -42,11 +43,11 @@
             <div
               class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3"
             >
-              <h5>Hang Sơn Đoòng</h5>
+              <h5 aria-level="2">Hang Sơn Đoòng</h5>
               <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
             </div>
           </div>
-          <div class="carousel-item position-relative">
+          <div role="group" aria-label="Ảnh 3 trên 3" class="carousel-item position-relative">
             <img width="960" height="641"
               decoding="async"
               class="d-block w-100"
@@ -56,7 +57,7 @@
             <div
               class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3"
             >
-              <h5>Thác Bản Giốc</h5>
+              <h5 aria-level="2">Thác Bản Giốc</h5>
               <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
             </div>
           </div>
@@ -84,14 +85,12 @@
               type="button"
               data-bs-target="#trinh"
               data-bs-slide-to="1"
-              class=""
               aria-label="Hang Sơn Đoòng"
             ></button
             ><button
               type="button"
               data-bs-target="#trinh"
               data-bs-slide-to="2"
-              class=""
               aria-label="Thác Bản Giốc"
             ></button>
           </div>
