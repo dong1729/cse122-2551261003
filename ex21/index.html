@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
@@ -7,37 +7,46 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body class="page">
-    <a class="skip" href="#content">Đến nội dung</a><header>
-      <span aria-hidden="true">&lt;/&gt;</span>
+    <a class="skip" href="#content">Đến nội dung</a>
+    <header>
+      <img src="images/logo.svg" alt="Logo lập trình Web" width="44" height="44" />
       <h1>Hệ thống bài tập Lập trình Web</h1>
     </header>
     <nav aria-label="Chủ đề môn Web">
-      <a href="../ex01/index.html">Ngôn ngữ HTML</a
-      ><a href="../ex12/index.html">Ngôn ngữ JavaScript</a
-      ><a href="../ex13/index.html">Các đối tượng trong JavaScript</a
-      ><a href="../ex18/index.html">CSS và bố cục hiện đại</a>
+      <a href="#html">Ngôn ngữ HTML</a>
+      <a href="#javascript">Ngôn ngữ JavaScript</a>
+      <a href="#objects">Các đối tượng trong JavaScript</a>
+      <a href="#css">CSS và bố cục hiện đại</a>
     </nav>
     <main id="content" tabindex="-1">
-      <h2>Bài tập HTML cơ bản</h2>
-      <div>
-        <a href="../ex01/index.html">Định dạng</a> ·
-        <a href="../ex06/index.html">Phân chia ô</a> ·
-        <a href="../ex11/index.html">Tìm về mỹ thuật</a>
-      </div>
-      <article>
-        Thiết kế trang web có nội dung như sau:
-        <p>
-          Trung Tâm Tin Học – ĐH KHTN<br />Chào mừng các bạn đến với ngôn ngữ
-          HTML
-        </p>
-      </article>
+      <section id="html" tabindex="-1">
+        <h2>Bài tập HTML cơ bản</h2>
+        <ul class="topics">
+          <li>Đảo chuỗi</li>
+          <li>Phân tích chuỗi</li>
+          <li>Tìm và thay thế</li>
+        </ul>
+        <article aria-label="Mẫu trình bày">
+          Thiết kế trang web có nội dung như sau:
+          <p>Trung Tâm Tin học – ĐH KHTN<br />Chào mừng các bạn đến với ngôn ngữ HTML</p>
+        </article>
+      </section>
+      <section id="javascript" tabindex="-1">
+        <h2>Ngôn ngữ JavaScript</h2>
+        <p>Nhập một chuỗi, đảo thứ tự các ký tự rồi hiển thị kết quả.</p>
+      </section>
+      <section id="objects" tabindex="-1">
+        <h2>Các đối tượng trong JavaScript</h2>
+        <p>Dùng đối tượng Date để hiển thị ngày, tháng và năm hiện tại.</p>
+      </section>
+      <section id="css" tabindex="-1">
+        <h2>CSS và bố cục hiện đại</h2>
+        <p>Dùng CSS Grid để sắp xếp banner, menu, nội dung và quảng cáo.</p>
+      </section>
     </main>
-    <aside aria-label="Điểm đến">
-      <a href="../ex03/index.html"
-        ><img width="1280" height="421" src="images/bay.jpg" alt="Khám phá Hạ Long" /></a
-      ><a href="../ex04/index.html"
-        ><img width="1920" height="1280" src="images/city.jpg" alt="Du lịch Đà Nẵng"
-      /></a>
+    <aside aria-label="Quảng cáo du lịch">
+      <a href="images/bay.jpg"><img width="1280" height="421" src="images/bay.jpg" alt="Khám phá Hạ Long" /></a>
+      <a href="images/city.jpg"><img width="1920" height="1280" src="images/city.jpg" alt="Du lịch Đà Nẵng" /></a>
     </aside>
   </body>
 </html>

@@ -28,9 +28,9 @@ p {
   margin: 0 0 0.7em;
 }
 main {
-  width: min(960px, 94%);
+  padding: 20px 22px;
   grid-area: main;
-  margin: 20px auto;
+  margin: 0;
   min-width: 0;
   overflow-wrap: anywhere;
 }
@@ -43,14 +43,13 @@ header {
   background-size: cover;
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 18px;
   color: white;
   padding: 16px;
 }
-header span {
-  font: bold 26px monospace;
-}
+header img { flex: none; }
 h1 {
+  text-shadow: 1px 2px 3px #0006;
   font-size: 22px;
   margin: 0;
 }
@@ -72,19 +71,28 @@ nav a:hover {
 h2 {
   color: var(--red);
 }
-main div {
+section:not(#html):not(:target),
+main:has(section:target:not(#html)) #html {
+  display: none;
+}
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+  border-radius: 6px;
+  margin: 0 0 18px;
+  list-style-position: inside;
   background: #fde68a;
   padding: 12px;
   color: black;
 }
-main a {
-  color: inherit;
-}
 article {
   padding: 24px;
   border: 1px solid #ddd;
+  border-radius: 6px;
 }
-p {
+article p {
+  margin: 14px 0;
   text-align: center;
 }
 aside {
@@ -101,7 +109,7 @@ aside {
     font-size: 1.35rem;
   }
   main {
-    margin-block: 1rem;
+    padding: 16px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -127,10 +135,12 @@ aside {
     grid-template-rows: auto;
   }
   aside {
+    gap: 12px;
     display: flex;
   }
   aside a {
-    width: 50%;
+    min-width: 0;
+    flex: 1;
   }
 }
 
@@ -148,12 +158,15 @@ aside {
 
 aside img {
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
 }
 
 nav a:focus-visible { outline-offset: -4px; text-decoration: underline; }
 @media (max-width: 420px) {
   article { padding: 14px; }
-  p { text-align: start; }
-  header { flex-wrap: wrap; }
+  header { gap: 12px; }
+  h1 { font-size: 1.125rem; }
 }
