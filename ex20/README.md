@@ -18,3 +18,14 @@ Chọn lần lượt 13 nút, từ Gray đến Alpha. Mỗi lần chỉ có mộ
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex20/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Dùng Tab chọn Gray rồi nhấn mũi tên trái để chuyển sang Alpha. Mũi tên phải đưa lựa chọn về Gray.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 20 ở chiều rộng 390 px" />
+
+</details>
