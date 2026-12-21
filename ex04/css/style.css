@@ -1,4 +1,5 @@
 :root {
+  --initial: #c62828;
   --da-nang-blue: #1565c0;
 }
 
@@ -31,6 +32,7 @@ h1 span {
   width: 100%;
   height: auto;
   max-height: 280px;
+  aspect-ratio: 660 / 280;
   object-fit: cover;
   border-radius: 8px;
   margin: 16px 0;
@@ -46,7 +48,7 @@ h1 span {
 
 .than-bai::first-letter {
   float: left;
-  color: #c62828;
+  color: var(--initial);
   font-size: 3rem;
   font-weight: bold;
   line-height: 0.85;
@@ -66,5 +68,6 @@ h1 span {
 @media (max-width: 600px) {
   body { padding: 16px; }
   .bai-viet { margin: 0 auto; }
-
+  .anh-da-nang { aspect-ratio: auto; max-height: none; }
+  .than-bai { text-align: start; }
 }
