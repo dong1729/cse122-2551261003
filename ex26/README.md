@@ -18,3 +18,14 @@ Nhập họ tên, mã sinh viên và email hợp lệ. Chọn lớp, kỹ năng 
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex26/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Nhập toàn dấu cách vào tên, thử gửi rồi sửa lại. Khi đặt lại biểu mẫu, lỗi cũ và kết quả đăng ký phải biến mất.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 26 ở chiều rộng 390 px" />
+
+</details>
