@@ -32,3 +32,14 @@ Giữ nguyên đường dẫn tương đối và chữ hoa, chữ thường củ
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex25/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Dùng Tab để chuyển thẳng đến nội dung chính. Kiểm tra ảnh đầu tiên có các đảo đá vôi trên vịnh và liên kết mở đúng địa danh.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 25 ở chiều rộng 390 px" />
+
+</details>
