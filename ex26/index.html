@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Biểu mẫu thực hành đăng ký Câu lạc bộ Lập trình Web." />
     <title>Đăng ký Câu lạc bộ Lập trình Web · Bài 26</title>
     <link
       rel="stylesheet"
@@ -34,7 +35,7 @@
               ><input
                 type="text"
                 class="form-control"
-                id="maSv" inputmode="numeric" spellcheck="false" autocomplete="off"
+                id="maSv" pattern="[0-9]+" title="Mã sinh viên chỉ gồm chữ số" inputmode="numeric" spellcheck="false" autocomplete="off"
                 placeholder="2251172001"
                 required
               />
@@ -67,9 +68,9 @@
                     name="kn"
                     type="radio"
                     id="skill0"
-                    value="HTML5/CSS3"
+                    value="HTML5 / CSS3"
                     checked
-                  /><label for="skill0">HTML5/CSS3</label>
+                  /><label for="skill0">HTML5 / CSS3</label>
                 </div>
                 <div class="form-field">
                   <input
