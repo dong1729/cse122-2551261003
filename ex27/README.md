@@ -18,3 +18,14 @@ Mở Chi tiết lần lượt trên cả ba thẻ. Tên và lịch trình minh h
 Từ thư mục gốc, chạy `npm run serve` với Python 3 và npm đã cài đặt. Mở `127.0.0.1:8000/ex27/`.
 
 [Nguyễn Hoà Đông · GitHub](https://github.com/dong1729)
+
+## Xem trên điện thoại
+
+Mở lần lượt cả ba thẻ, đối chiếu tên điểm đến với tiêu đề hộp thoại. Khi chiều cao cửa sổ nhỏ, cuộn trong hộp để đến nút đóng.
+
+<details>
+<summary>Cốc Cốc · 390 × 900 px · chế độ tối</summary>
+
+<img src="images/mobile-dark.jpg" width="295" alt="Bài 27 ở chiều rộng 390 px" />
+
+</details>
