@@ -1,4 +1,11 @@
 :root {
+  --text: #172033;
+  --bg: #f6f8fc;
+  --surface: white;
+  --highlight: #a78bfa;
+  --focus: #f59e0b;
+  --danger-bg: #fde2e2;
+  --alert: var(--danger);
   --primary: #6d28d9;
   --divider: #ede9fe;
   --danger: #b91c1c;
@@ -12,8 +19,8 @@ body {
   font:
     16px/1.55 system-ui,
     sans-serif;
-  color: #172033;
-  background: #f6f8fc;
+  color: var(--text);
+  background: var(--bg);
 }
 img {
   max-width: 100%;
@@ -31,14 +38,11 @@ p {
   margin: 0 0 0.7em;
 }
 main {
-  width: min(960px, 94%);
+  width: min(600px, 94%);
   margin: 3rem auto;
 }
-main {
-  max-width: 600px;
-}
 .ung-dung {
-  background: white;
+  background: var(--surface);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
@@ -58,7 +62,7 @@ h1 {
 }
 form,
 li,
-label {
+li label {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -70,7 +74,7 @@ button {
   border-radius: 6px;
 }
 form input,
-label {
+li label {
   flex: 1;
   min-width: 0;
 }
@@ -80,31 +84,54 @@ ul {
   margin: 0;
 }
 li {
+  cursor: pointer;
   border-bottom: 1px dashed var(--divider);
 }
-label {
+li label {
   cursor: pointer;
   overflow-wrap: anywhere;
   padding: 16px 0;
 }
 .o-kiem {
-  accent-color: var(--primary);
+  appearance: none;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 0;
+  border: 2px solid var(--highlight);
+  border-radius: 5px;
+  cursor: pointer;
   width: 20px;
   height: 20px;
   flex: none;
 }
+.o-kiem:checked {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.o-kiem:checked::after {
+  content: "";
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-1px) rotate(45deg);
+}
+button:hover { filter: brightness(0.92); }
+button:active { transform: translateY(1px); }
 .done .ten-viec {
   color: var(--done);
   text-decoration: line-through;
 }
 .nut-xoa {
-  background: #fde2e2;
+  flex: none;
+  background: var(--danger-bg);
   color: var(--danger);
   padding: 5px 12px;
 }
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -113,23 +140,6 @@ label {
   }
   main {
     margin-block: 1rem;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::after {
-    transition: none !important;
-    animation: none !important;
-  }
-}
-@media (prefers-color-scheme: dark) {
-  body.page {
-    background: #111827;
-    color: #e5e7eb;
-  }
-  .panel {
-    background: #1e293b;
-    color: #f8fafc;
   }
 }
 @media (max-width: 480px) {
@@ -149,19 +159,8 @@ form button,
 .nut-xoa {
   min-height: 44px;
 }
-li {
-  cursor: pointer;
-}
 li:focus-within {
-  outline: 2px solid #a78bfa;
-}
-@media (prefers-color-scheme: dark) {
-  form input {
-    color-scheme: dark;
-  }
-  li {
-    border-color: #64748b;
-  }
+  outline: 2px solid var(--highlight);
 }
 
 #task-error:empty {
@@ -172,32 +171,37 @@ li:focus-within {
   margin: 0 24px 12px;
 }
 #task-error {
-  color: var(--danger);
+  color: var(--alert);
 }
 #task-input[aria-invalid="true"] {
   border-color: currentColor;
-  outline-color: var(--danger);
+  outline-color: var(--alert);
 }
 .ten-viec {
   min-width: 0;
   overflow-wrap: anywhere;
 }
-.nut-xoa {
-  flex: none;
-}
-@media (max-width: 360px) {
+
+@media (max-width: 440px) {
   .thanh-nhap {
     flex-wrap: wrap;
   }
-  .thanh-nhap input {
+  .thanh-nhap label {
     flex-basis: 100%;
   }
-  .thanh-nhap button {
-    width: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #111827;
+    --surface: #1e293b;
+    --text: #f8fafc;
+    --divider: #64748b;
+    --alert: #fecaca;
   }
 }
-@media (prefers-color-scheme: dark) {
-  #task-error {
-    color: #fecaca;
-  }
+@media (forced-colors: active) {
+  .o-kiem { appearance: auto; }
+  .o-kiem::after { display: none; }
 }
