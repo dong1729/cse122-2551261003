@@ -1,4 +1,5 @@
 :root {
+  --paper: #fff;
   --banner-start: #c9a227;
   --banner-end: #a8861b;
 }
@@ -17,7 +18,7 @@ body {
   padding: 28px 36px;
   box-sizing: border-box;
   background: linear-gradient(160deg, var(--banner-start), var(--banner-end));
-  color: #ffffff;
+  color: var(--paper);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
   overflow: hidden;
 }
@@ -36,6 +37,7 @@ body {
 }
 
 .anh-noi {
+  max-width: 100%;
   width: 260px;
   height: auto;
   float: right;
@@ -61,4 +63,13 @@ body {
     max-width: 320px;
     margin: 0 auto 16px;
   }
+}
+
+@media (max-width: 420px) {
+  body { padding: 8px; }
+  .banner { margin-block: 8px; }
+  .banner p { text-align: start; }
+}
+@media (prefers-contrast: more) {
+  .banner { --banner-start: #786013; --banner-end: #594604; }
 }
