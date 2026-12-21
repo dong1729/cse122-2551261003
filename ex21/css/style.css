@@ -11,17 +11,16 @@ body {
     16px/1.55 system-ui,
     sans-serif;
   color: #172033;
-  background: #f6f8fc;
+  display: grid;
+  grid-template-columns: 200px 1fr 170px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "banner banner banner" "menu main qc";
+  min-height: 100vh;
+  background: white;
 }
 img {
   max-width: 100%;
-}
-button,
-input {
-  font: inherit;
-}
-button {
-  cursor: pointer;
+  height: auto;
 }
 h1,
 h2,
@@ -30,16 +29,12 @@ p {
 }
 main {
   width: min(960px, 94%);
-  margin: 3rem auto;
+  grid-area: main;
+  margin: 20px auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
-body {
-  display: grid;
-  grid-template-columns: 200px 1fr 170px;
-  grid-template-rows: auto 1fr;
-  grid-template-areas: "banner banner banner" "menu main qc";
-  min-height: 100vh;
-  background: white;
-}
+
 header {
   grid-area: banner;
   background:
@@ -73,10 +68,7 @@ nav a {
 nav a:hover {
   background: #700;
 }
-main {
-  grid-area: main;
-  margin: 20px auto;
-}
+
 h2 {
   color: var(--red);
 }
@@ -120,13 +112,12 @@ aside {
   }
 }
 @media (prefers-color-scheme: dark) {
-  body.page {
+  body {
     background: #111827;
     color: #e5e7eb;
   }
-  .panel {
-    background: #1e293b;
-    color: #f8fafc;
+  h2 {
+    color: #fca5a5;
   }
 }
 @media (max-width: 768px) {
@@ -142,15 +133,6 @@ aside {
     width: 50%;
   }
 }
-@media (prefers-color-scheme: dark) {
-  h2 {
-    color: #fca5a5;
-  }
-}
-
-img {
-  height: auto;
-}
 
 .skip {
   position: absolute;
@@ -163,11 +145,15 @@ img {
 .skip:focus {
   top: 12px;
 }
-main {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
+
 aside img {
   display: block;
   margin-bottom: 8px;
+}
+
+nav a:focus-visible { outline-offset: -4px; text-decoration: underline; }
+@media (max-width: 420px) {
+  article { padding: 14px; }
+  p { text-align: start; }
+  header { flex-wrap: wrap; }
 }
