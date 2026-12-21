@@ -34,7 +34,6 @@ h1 {
   background-color: #ffd9e6;
 }
 
-
 .khung-tho p {
   margin: 16px 0;
   color: var(--poem-blue);
@@ -42,8 +41,7 @@ h1 {
   line-height: 1.7;
 }
 
-
-.do {
+.khung-tho p.do {
   color: var(--poem-red);
 }
 
@@ -52,4 +50,10 @@ hr {
   margin: 18px auto;
   border: 0;
   border-top: 1px solid var(--poem-blue);
+}
+
+@media (max-width: 420px) {
+  body { padding: 8px; }
+  .khung-tho { padding: 16px 8px; }
+  .khung-tho p { text-wrap: balance; }
 }
