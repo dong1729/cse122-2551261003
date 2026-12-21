@@ -45,7 +45,7 @@ h1 { margin: 0 0 12px; font-size: 1.4rem; }
 }
 
 #form-lich label { display: grid; gap: 3px; text-align: start; }
-input, button { font: inherit; padding: 4px 6px; }
+input, button { min-height: 44px; font: inherit; padding: 4px 6px; }
 input { width: 58px; }
 #year { width: 75px; }
 button { background: var(--blue); color: #fff; border: 0; border-radius: 5px; cursor: pointer; }
@@ -59,13 +59,18 @@ button { background: var(--blue); color: #fff; border: 0; border-radius: 5px; cu
   .to-lich, .chao, #date-error { background: #fff; }
   .chao, #date-error { border-radius: 6px; padding: 6px; }
   #form-lich :focus-visible { outline-color: #93c5fd; }
-  button { color: #fff; }
 }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
-input, button { min-height: 44px; }
 
 @media (max-width: 400px) {
   .khung-bai { padding: 12px; }
   #form-lich { gap: 6px; padding: 8px; }
   #form-lich button { width: 100%; }
+}
+
+#form-lich input[aria-invalid="true"] { border: 2px solid var(--red); }
+#form-lich button:hover { filter: brightness(0.9); }
+@media (max-width: 340px) {
+  #form-lich { padding: 6px 2px; gap: 4px; }
+  #form-lich label { min-width: 0; }
 }
