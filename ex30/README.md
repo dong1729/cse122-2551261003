@@ -26,6 +26,7 @@ Dùng nút Quay lại của trình duyệt sau khi đổi mục. Mục được 
 
 | Thao tác | Kết quả mong đợi |
 | --- | --- |
+| Thêm tên dài rồi chọn mục Bài tập | Ô nhập giới hạn 100 ký tự, tên dài xuống dòng trong danh sách |
 | Thêm một tên dài không có khoảng trắng | Tên xuống dòng trong danh sách |
 | Thử tên toàn dấu cách | Không thêm dòng rỗng, con trỏ ở ô nhập |
 
