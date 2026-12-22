@@ -26,6 +26,7 @@ Chọn từng chỉ mục và dùng Trước, Tiếp. Mỗi ảnh có số thứ
 
 | Thao tác | Kết quả mong đợi |
 | --- | --- |
+| Bật giảm chuyển động rồi chọn lần lượt ba chấm | Ảnh đổi đúng thứ tự, không cần cuộn mượt |
 | Bấm chỉ mục thứ ba | Ảnh và chú thích là Thác Bản Giốc |
 | Chọn Chi phí | Giá trọn gói hiện bên dưới, ảnh vẫn giữ nguyên |
 
