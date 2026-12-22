@@ -26,6 +26,7 @@ Chọn trang cuối rồi bấm Trước. Kiểm tra nút Sau được bật l�
 
 | Thao tác | Kết quả mong đợi |
 | --- | --- |
+| Dùng Home, End hoặc phím mũi tên rồi nhấn Enter | Tiêu điểm chuyển tới số trang, Enter xác nhận trang đang chọn |
 | Đưa tiêu điểm tới bảng trên điện thoại | Cuộn ngang trong bảng mà trang không tràn |
 | Chọn trang 3 rồi Trước | Nút Sau bị khoá ở trang 3 và hoạt động lại ở trang 2 |
 
