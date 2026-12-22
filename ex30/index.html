@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Theo dõi số sinh viên, bài nộp và tiến độ bốn chương học phần Web." />
     <title>CSE.TLU Admin · Bài 30</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
@@ -16,39 +17,41 @@
       <div class="row g-0 min-vh-100">
         <aside class="sidebar bg-inverse fg-white p-5">
           <h5 class="fw-bold border-bottom pb-3">CSE.TLU Admin</h5>
-          <ul class="nav flex-column gap-1 mt-5">
-            <li class="nav-item">
-              <a
-                href="#overview"
-                class="nav-link w-100 justify-content-start active bg-primary fg-white rounded"
-                aria-current="page"
-                >Tổng quan</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#students"
-                class="nav-link w-100 justify-content-start fg-white fg-opacity-50"
-                >Sinh viên</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#tasks"
-                class="nav-link w-100 justify-content-start fg-white fg-opacity-50"
-                >Bài tập</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#report"
-                class="nav-link w-100 justify-content-start fg-white fg-opacity-50"
-                >Báo cáo</a
-              >
-            </li>
-          </ul>
+          <nav aria-label="Điều hướng học phần">
+            <ul class="nav flex-column gap-1 mt-5">
+              <li class="nav-item">
+                <a
+                  href="#overview"
+                  class="nav-link w-100 justify-content-start active bg-primary fg-white rounded"
+                  aria-current="page"
+                  >Tổng quan</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#students"
+                  class="nav-link w-100 justify-content-start fg-white fg-opacity-50"
+                  >Sinh viên</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#tasks"
+                  class="nav-link w-100 justify-content-start fg-white fg-opacity-50"
+                  >Bài tập</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#report"
+                  class="nav-link w-100 justify-content-start fg-white fg-opacity-50"
+                  >Báo cáo</a
+                >
+              </li>
+            </ul>
+          </nav>
         </aside>
-        <main id="overview" class="col p-7">
+        <main tabindex="-1" id="overview" class="col p-7">
           <header
             class="d-flex justify-content-between align-items-center mb-7"
           >
@@ -61,7 +64,7 @@
               + Thêm bài tập
             </button>
           </header>
-          <div id="students" class="row g-5 mb-7">
+          <div tabindex="-1" id="students" class="row g-5 mb-7">
             <div class="md:col-3">
               <div class="card shadow-sm border-0 h-100">
                 <div class="card-body">
@@ -147,7 +150,7 @@
               </div>
             </div>
           </div>
-          <section aria-labelledby="progress-title" id="report" class="card shadow-sm border-0">
+          <section aria-labelledby="progress-title" tabindex="-1" id="report" class="card shadow-sm border-0">
             <div role="heading" aria-level="2" id="progress-title" class="card-header bg-white fw-bold">Tiến độ theo chương</div>
             <ul class="list-group list-group-flush">
               <li
@@ -184,7 +187,7 @@
           <form popover id="new" aria-label="Thêm bài tập">
             <label for="title">Tên bài tập</label
             ><input
-              id="title" maxlength="150" autofocus
+              id="title" type="text" autofocus
               class="form-control"
               required
               maxlength="100"

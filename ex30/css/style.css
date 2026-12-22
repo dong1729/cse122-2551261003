@@ -92,3 +92,5 @@ main.col {
     padding: 16px;
   }
 }
+
+#tasks li { overflow-wrap: anywhere; }
