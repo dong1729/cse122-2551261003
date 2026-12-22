@@ -26,6 +26,7 @@ Mở cả ba hộp thoại và đối chiếu tiêu đề, lịch trình, giá v
 
 | Thao tác | Kết quả mong đợi |
 | --- | --- |
+| Đóng hộp thoại rồi mở địa danh khác | Sự kiện show.bs.dialog cập nhật cả tên, lịch trình và giá vé minh họa |
 | Mở Chi tiết ở thẻ thứ hai | Tiêu đề đúng Đồng bằng sông Cửu Long |
 | Đóng hộp thoại rồi mở thẻ cuối | Lịch trình thay đổi, không còn nội dung thẻ trước |
 
