@@ -26,6 +26,7 @@ Thử bỏ trống tên, nhập chữ vào mã sinh viên hoặc nhập email th
 
 | Thao tác | Kết quả mong đợi |
 | --- | --- |
+| Nhập tên chỉ có dấu cách rồi sửa và đăng ký lại | Chỉ hiện thông báo thành công sau khi thông tin hợp lệ |
 | Nhập mã có số 0 ở đầu | Kết quả không làm mất chữ số đầu |
 | Bỏ cam kết hoặc nhập tên toàn dấu cách | Không hiện xác nhận thành công |
 
