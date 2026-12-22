@@ -1,12 +1,12 @@
 # Bài 25 · Du lịch với Navbar và Grid
 
-HTML, CSS và Bootstrap 5.3.3
+HTML, CSS và Bootstrap 6.0.0-alpha.2
 
 ![Giao diện bài 25 trên máy tính](images/preview.jpg)
 
 ## Cài đặt
 
-Cần kết nối Internet để tải Bootstrap 5.3.3 qua jsDelivr. Từ thư mục gốc của kho, chạy lệnh sau với npm và Python 3.
+Cần kết nối Internet để tải Bootstrap 6.0.0-alpha.2 qua jsDelivr. Từ thư mục gốc của kho, chạy lệnh sau với npm và Python 3.
 
     npm run serve
 
@@ -16,11 +16,11 @@ Mở [bài 25 trên máy](http://127.0.0.1:8000/ex25/) bằng Cốc Cốc. Nhấ
 
 Mở menu và chọn Điểm đến để xem ba thẻ du lịch. Mỗi nút Xem thêm dẫn đến bài viết tương ứng.
 
-Trang sử dụng Bootstrap 5.3.3. Dùng bàn phím để đi đến vùng Điểm đến và chân trang qua thanh điều hướng.
+Dưới 1024 px, menu mở từ bên phải. Chọn liên kết hoặc nhấn Esc để đóng. Từ 768 px, ba ảnh cao 180 px nằm cùng hàng. Dùng bàn phím để đi đến vùng Điểm đến và chân trang qua thanh điều hướng.
 
 ## Cấu trúc
 
-[index.html](index.html) · [css/style.css](css/style.css) · [images](images)
+[index.html](index.html) · [css/style.css](css/style.css) · [images](images) · [js/script.js](js/script.js)
 
 ## Kiểm tra trên trình duyệt
 

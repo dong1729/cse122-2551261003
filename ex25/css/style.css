@@ -2,9 +2,7 @@
   --night: #111827;
   --surface: #1e293b;
 }
-body {
-  background: #f8f9fa;
-}
+
 
 .card-img-top {
   height: 180px;
@@ -25,8 +23,8 @@ body {
 }
 
 @media (prefers-color-scheme: dark) {
-  body {
-    background: var(--night);
+  body.bg-1 {
+    background: var(--night) !important;
     color: #f8fafc;
   }
   main .bg-white,
@@ -34,10 +32,10 @@ body {
     background-color: var(--surface) !important;
     color: #f8fafc;
   }
-  main .text-muted {
+  main .fg-3 {
     color: #cbd5e1 !important;
   }
-  .btn-outline-primary {
+  .btn-outline.theme-primary {
     --bs-btn-color: #93c5fd;
   }
 }
@@ -57,7 +55,7 @@ body {
 #diem-den, #lien-he { scroll-margin-top: 1rem; }
 .navbar .nav-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1023.98px) {
   .navbar-nav .nav-link {
     display: flex;
     align-items: center;

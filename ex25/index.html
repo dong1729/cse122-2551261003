@@ -5,87 +5,79 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Khám phá Vịnh Hạ Long, Thác Bản Giốc và đỉnh Fansipan cùng CSE.TLU Travel." />
     <title>Trang du lịch - CSE.TLU Travel</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body id="home">
+  <body class="bg-1" id="home">
     <a class="visually-hidden-focusable p-2" href="#content">Đến nội dung chính</a>
-    <nav aria-label="Điều hướng du lịch" class="navbar navbar-expand-lg navbar-dark bg-primary">
-        <div class="container">
-          <a class="navbar-brand fw-bold" href="#home">CSE.TLU Travel</a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
-            aria-controls="navbarNav"
-            aria-expanded="false"
-            aria-label="Bật hoặc tắt menu điều hướng"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#home"
-                  >Trang chủ</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#diem-den">Điểm đến</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#lien-he">Liên hệ</a>
-              </li>
+    <nav class="navbar lg:navbar-expand bg-primary" data-bs-theme="dark" aria-label="Điều hướng du lịch">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">CSE.TLU Travel</a>
+        <button type="button" class="btn-icon navbar-toggler" data-bs-toggle="drawer"
+          data-bs-target="#menu" aria-controls="menu" aria-haspopup="dialog" aria-label="Mở menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="menu" aria-labelledby="menu-title">
+          <div class="drawer-header">
+            <span class="drawer-title" id="menu-title">CSE.TLU Travel</span>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Đóng menu"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="nav navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" aria-current="location" href="#home">Trang chủ</a></li>
+              <li class="nav-item"><a class="nav-link" href="#diem-den">Điểm đến</a></li>
+              <li class="nav-item"><a class="nav-link" href="#lien-he">Liên hệ</a></li>
             </ul>
           </div>
+        </dialog>
+      </div>
+    </nav>
+    <main id="content" tabindex="-1" class="container py-7">
+      <header class="p-7 mb-7 bg-white rounded-5 shadow-sm">
+        <h1 class="fs-3xl fw-bold">Khám phá Việt Nam</h1>
+        <p class="fg-3 mb-0">Giao diện sử dụng Bootstrap Navbar và Grid 12 cột</p>
+      </header>
+      <section class="row g-7" id="diem-den" tabindex="-1" aria-label="Điểm đến">
+        <div class="md:col-4">
+          <article aria-labelledby="card-title-1" class="card h-100 shadow-sm">
+            <img fetchpriority="high" width="1280" height="421" class="card-img-top" src="images/1-vinh-ha-long.jpg" alt="Các đảo đá vôi giữa Vịnh Hạ Long" />
+            <div class="card-body">
+              <h5 aria-level="2" id="card-title-1" class="card-title">Vịnh Hạ Long</h5>
+              <p class="card-text fg-3">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
+              <a aria-label="Xem thêm về Vịnh Hạ Long" href="https://vi.wikipedia.org/wiki/V%E1%BB%8Bnh_H%E1%BA%A1_Long" class="btn-outline theme-primary btn-sm align-self-start">Xem thêm</a>
+            </div>
+          </article>
         </div>
-      </nav>
-      <main id="content" tabindex="-1" class="container py-4">
-        <div class="p-4 mb-4 bg-white rounded-3 shadow-sm">
-          <h1 class="display-6 fw-bold">Khám phá Việt Nam</h1>
-          <p class="text-muted mb-0">Giao diện sử dụng Bootstrap Navbar và Grid 12 cột
-          </p>
+        <div class="md:col-4">
+          <article aria-labelledby="card-title-2" class="card h-100 shadow-sm">
+            <img width="1150" height="768" class="card-img-top" src="images/3-thac-ban-gioc.jpg" alt="Các tầng thác Bản Giốc giữa núi rừng" />
+            <div class="card-body">
+              <h5 aria-level="2" id="card-title-2" class="card-title">Thác Bản Giốc</h5>
+              <p class="card-text fg-3">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
+              <a aria-label="Xem thêm về Thác Bản Giốc" href="https://vi.wikipedia.org/wiki/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c" class="btn-outline theme-primary btn-sm align-self-start">Xem thêm</a>
+            </div>
+          </article>
         </div>
-        <div class="row g-4" id="diem-den" tabindex="-1" role="region" aria-label="Điểm đến">
-          <div class="col-md-4">
-            <article aria-labelledby="card-title-1" class="card h-100 shadow-sm">
-              <img fetchpriority="high" width="1280" height="421" class="card-img-top" src="images/1-vinh-ha-long.jpg" alt="Các đảo đá vôi giữa Vịnh Hạ Long" />
-              <div class="card-body">
-                <h5 aria-level="2" id="card-title-1" class="card-title">Vịnh Hạ Long</h5>
-                <p class="card-text text-muted">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
-                <a aria-label="Xem thêm về Vịnh Hạ Long" href="https://vi.wikipedia.org/wiki/V%E1%BB%8Bnh_H%E1%BA%A1_Long" class="btn btn-outline-primary btn-sm">Xem thêm</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article aria-labelledby="card-title-2" class="card h-100 shadow-sm">
-              <img width="1150" height="768" class="card-img-top" src="images/3-thac-ban-gioc.jpg" alt="Các tầng thác Bản Giốc giữa núi rừng" />
-              <div class="card-body">
-                <h5 aria-level="2" id="card-title-2" class="card-title">Thác Bản Giốc</h5>
-                <p class="card-text text-muted">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
-                <a aria-label="Xem thêm về Thác Bản Giốc" href="https://vi.wikipedia.org/wiki/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c" class="btn btn-outline-primary btn-sm">Xem thêm</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article aria-labelledby="card-title-3" class="card h-100 shadow-sm">
-              <img width="2560" height="1917" class="card-img-top" src="images/4-fansipan.jpg" alt="Khung cảnh trên đỉnh Fansipan" />
-              <div class="card-body">
-                <h5 aria-level="2" id="card-title-3" class="card-title">Đỉnh Fansipan</h5>
-                <p class="card-text text-muted">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
-                <a aria-label="Xem thêm về Fansipan" href="https://vi.wikipedia.org/wiki/Phan_Xi_P%C4%83ng" class="btn btn-outline-primary btn-sm">Xem thêm</a>
-              </div>
-            </article>
-          </div>
+        <div class="md:col-4">
+          <article aria-labelledby="card-title-3" class="card h-100 shadow-sm">
+            <img width="2560" height="1917" class="card-img-top" src="images/4-fansipan.jpg" alt="Khung cảnh trên đỉnh Fansipan" />
+            <div class="card-body">
+              <h5 aria-level="2" id="card-title-3" class="card-title">Đỉnh Fansipan</h5>
+              <p class="card-text fg-3">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
+              <a aria-label="Xem thêm về Fansipan" href="https://vi.wikipedia.org/wiki/Phan_Xi_P%C4%83ng" class="btn-outline theme-primary btn-sm align-self-start">Xem thêm</a>
+            </div>
+          </article>
         </div>
-      </main>
-      <footer class="bg-dark text-white text-center py-3" id="lien-he" tabindex="-1">
-        © 2026 CSE.TLU - Bootstrap 5
-      </footer>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      </section>
+    </main>
+    <footer class="bg-black fg-white text-center py-5 mt-7" id="lien-he" tabindex="-1">
+      © 2026 CSE.TLU - Bootstrap 6
+    </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/script.js"></script>
   </body>
 </html>
