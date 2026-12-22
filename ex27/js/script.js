@@ -13,11 +13,6 @@ function initDetails() {
   dialog.addEventListener("show.bs.dialog", (event) => {
     if (event.relatedTarget) showDetails(event.relatedTarget);
   });
-  document
-    .querySelectorAll("[data-title]")
-    .forEach((button) =>
-      button.addEventListener("click", () => showDetails(button)),
-    );
 }
 
 initDetails();
