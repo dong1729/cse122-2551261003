@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Biểu mẫu thực hành đăng ký Câu lạc bộ Lập trình Web." />
     <title>Đăng ký Câu lạc bộ Lập trình Web · Bài 26</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
@@ -35,20 +36,22 @@
               ><input
                 type="text"
                 class="form-control"
-                id="maSv" pattern="[0-9]+" title="Mã sinh viên chỉ gồm chữ số" inputmode="numeric" spellcheck="false" autocomplete="off"
+                aria-describedby="id-hint" id="maSv" pattern="[0-9]+" title="Mã sinh viên chỉ gồm chữ số" inputmode="numeric" spellcheck="false" autocomplete="off"
                 placeholder="2251172001"
                 required
               />
+              <small id="id-hint" class="visually-hidden">Chỉ nhập chữ số, giữ cả số 0 ở đầu.</small>
             </div>
             <div class="md:col-6 form-field">
               <label class="form-label fw-semibold" for="email">Email</label
               ><input
                 type="email"
                 class="form-control"
-                id="email" autocomplete="email"
+                aria-describedby="email-hint" id="email" autocomplete="email"
                 placeholder="sv@tlu.edu.vn"
                 required
               />
+              <small id="email-hint" class="visually-hidden">Ví dụ sv@tlu.edu.vn</small>
             </div>
             <div class="md:col-6 form-field">
               <label class="form-label fw-semibold" for="lop">Lớp</label

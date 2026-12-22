@@ -38,7 +38,7 @@ function initClub() {
       if (field.willValidate) field.setAttribute("aria-invalid", String(!field.validity.valid));
     }
     if (!form.checkValidity()) {
-      form.querySelector(":invalid")?.focus();
+      hide();
       form.reportValidity();
       return;
     }
