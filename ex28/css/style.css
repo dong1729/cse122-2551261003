@@ -59,3 +59,9 @@
 @media (forced-colors: active) {
   .nav-pills [aria-selected="true"] { border: 2px solid Highlight; }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-inner {
+    scroll-behavior: auto;
+  }
+}
