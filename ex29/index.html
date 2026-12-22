@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Bảng điểm học kỳ 2 năm 2026 với năm sinh viên và điều khiển phân trang." />
     <title>Bảng kết quả học tập · Bài 29</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
@@ -90,16 +91,16 @@
           <nav aria-label="Trang kết quả" aria-describedby="sample-note">
             <ul class="pagination justify-content-center mb-0">
               <li class="page-item disabled">
-                <a href="#results" class="page-link">Trước</a>
+                <a href="#results" class="page-link" aria-disabled="true" tabindex="-1">Trước</a>
               </li>
               <li class="page-item active">
-                <a href="#results" class="page-link" aria-current="page">1</a>
+                <a href="#results" class="page-link" aria-label="Trang 1" aria-current="page">1</a>
               </li>
               <li class="page-item">
-                <a href="#results" class="page-link">2</a>
+                <a href="#results" class="page-link" aria-label="Trang 2">2</a>
               </li>
               <li class="page-item">
-                <a href="#results" class="page-link">3</a>
+                <a href="#results" class="page-link" aria-label="Trang 3">3</a>
               </li>
               <li class="page-item">
                 <a href="#results" class="page-link">Sau</a>

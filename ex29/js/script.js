@@ -28,3 +28,17 @@ links.forEach((link, i) =>
   }),
 );
 update();
+
+links.forEach((link, index) => {
+  link.addEventListener("keydown", (event) => {
+    const targets = {
+      Home: 1,
+      End: last,
+      ArrowLeft: Math.max(1, index - 1),
+      ArrowRight: Math.min(last, index + 1),
+    };
+    if (!Object.hasOwn(targets, event.key) || event.altKey || event.metaKey || event.ctrlKey) return;
+    event.preventDefault();
+    links[targets[event.key]].focus();
+  });
+});
